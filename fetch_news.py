@@ -203,9 +203,10 @@ PHOTO_QUERIES = {
     "animal": (["lion", "tiger", "elephant", "wolf"], 5),
     # Ladies: REAL photos only (no drawings/paintings/posters), tasteful
     # beach/bikini, adult, free-licensed — nothing explicit.
-    "pinup": (["bikini beach", "swimsuit model", "bikini", "woman beach",
-               "beach volleyball woman", "bikini model", "woman sunglasses beach",
-               "beach woman summer", "swimsuit woman", "woman pool summer"], 40),
+    "pinup": (["bikini beach", "swimsuit model", "bikini model", "plus size model",
+               "fashion model", "model woman", "woman fashion photography",
+               "beach volleyball woman", "woman sunglasses beach",
+               "swimsuit woman", "woman pool summer", "beautiful woman"], 40),
     # Famous art, public domain, with title + credit info on the card.
     "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
              "Hokusai", "Rembrandt painting", "Gustav Klimt"], 6),
@@ -223,7 +224,7 @@ PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "
                      "portrait of old", "painting", "museum", "drawing", "illustration",
                      "poster", "elvgren", "nose art", "vintage", "cartoon", "anime",
                      "naturist", "nudist", "fortepan", "mother", "kid", "newborn",
-                     "portrait", "puvis", "chavannes", "army", "gallery", "museum"]
+                     "puvis", "chavannes", "army", "gallery", "museum", "fat jew", "balaclava", "smog", "te papa", "glimpse", "minolta", "goggles"]
 
 
 def _commons_search(query, rng, limit=24):
