@@ -197,13 +197,13 @@ def nasa_photo_items(now):
 
 
 PHOTO_QUERIES = {
-    "food": (["bacon cheeseburger", "tacos", "pizza", "grilled steak", "fried chicken", "ice cream sundae"], 25),
-    "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 6),
-    "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 5),
-    "animal": (["lion", "tiger", "elephant", "wolf"], 5),
+    "food": (["bacon cheeseburger", "tacos", "pizza", "grilled steak", "fried chicken", "ice cream sundae"], 40),
+    "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 8),
+    "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 6),
+    "animal": (["lion", "tiger", "elephant", "wolf"], 6),
     # Famous art, public domain, with title + credit info on the card.
     "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
-             "Hokusai", "Rembrandt painting", "Gustav Klimt"], 6),
+             "Hokusai", "Rembrandt painting", "Gustav Klimt"], 8),
 }
 PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                "diagram", "map of", "logo", "screenshot", "line drawing",
@@ -369,13 +369,13 @@ def photo_items(now):
     import random
     rng = random.Random(now.strftime("%Y-%m-%d") + str(now.hour // 12))
     out = []
-    out += _nasa_photos("rocket", "rocket launch", 4, now, rng)
+    out += _nasa_photos("rocket", "rocket launch", 5, now, rng)
     out += _nasa_photos("rocket", "SpaceX Falcon launch", 3, now, rng)
-    out += _nasa_photos("earth", "Earth from ISS", 3, now, rng)
-    out += _nasa_photos("earth", "nebula Hubble", 3, now, rng)
-    out += _nasa_photos("earth", "galaxy James Webb", 3, now, rng)
+    out += _nasa_photos("earth", "Earth from ISS", 4, now, rng)
+    out += _nasa_photos("earth", "nebula Hubble", 4, now, rng)
+    out += _nasa_photos("earth", "galaxy James Webb", 4, now, rng)
     out += _nasa_photos("earth", "Pillars of Creation", 2, now, rng)
-    babes = _unsplash_babes(rng)
+    babes = _unsplash_babes(rng, cap=50)
     print(f"photos pinup (Unsplash pool): {len(babes)}")
     out += babes
     for cat, (queries, cap) in PHOTO_QUERIES.items():
