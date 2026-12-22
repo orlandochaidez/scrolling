@@ -224,7 +224,7 @@ PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "
                      "portrait of old", "painting", "museum", "drawing", "illustration",
                      "poster", "elvgren", "nose art", "vintage", "cartoon", "anime",
                      "naturist", "nudist", "fortepan", "mother", "kid", "newborn",
-                     "puvis", "chavannes", "army", "gallery", "museum", "fat jew", "balaclava", "smog", "te papa", "glimpse", "minolta", "goggles"]
+                     "puvis", "chavannes", "army", "gallery", "museum", "fat jew", "balaclava", "david jones", "jones-roberts", "eva rinaldi", "smog", "te papa", "glimpse", "minolta", "goggles"]
 
 
 def _commons_search(query, rng, limit=24):
