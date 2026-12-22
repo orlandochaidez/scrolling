@@ -10,21 +10,21 @@
 <meta name="apple-mobile-web-app-title" content="Scrolling">
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0;padding:0;background:#f6f0df;color:#191713;
+  html,body{margin:0;padding:0;width:100%;overflow-x:hidden;background:#f6f0df;color:#191713;
     font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overscroll-behavior:none}
-  #feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+  #feed{height:100dvh;width:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none}
   #feed::-webkit-scrollbar{display:none}
-  .card{position:relative;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;
+  .card{position:relative;height:100dvh;width:100%;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;
     display:flex;flex-direction:column;justify-content:center;
     padding:56px 34px 84px;max-width:560px;margin:0 auto}
   #progress{position:fixed;top:0;left:0;height:4px;background:#191713;width:0;z-index:20;
     transition:width .3s ease}
   #xp{position:fixed;left:18px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;
     font-size:12px;font-weight:800;letter-spacing:.06em;color:#8a7f66}
-  .big{font-size:clamp(30px,8.4vw,44px);font-weight:900;letter-spacing:-.03em;line-height:1.08}
+  .big{overflow-wrap:break-word;font-size:clamp(30px,8.4vw,44px);font-weight:900;letter-spacing:-.03em;line-height:1.08}
   .serif{font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,7.6vw,38px);
     line-height:1.28;font-weight:600}
-  .small{font-size:17px;line-height:1.55;color:#5c5546;margin-top:18px}
+  .small{overflow-wrap:break-word;font-size:17px;line-height:1.55;color:#5c5546;margin-top:18px}
   .author{font-size:15px;color:#8a7f66;margin-top:20px;font-weight:700;letter-spacing:.04em}
   .huge{font-size:clamp(56px,17vw,92px);font-weight:950;letter-spacing:-.045em;line-height:1}
   .step{font-size:clamp(21px,6vw,28px);font-weight:750;color:#3d382e;margin-top:20px}
@@ -123,6 +123,28 @@
   #still button{font:inherit;font-size:16px;font-weight:850;padding:15px 30px;border-radius:99px;cursor:pointer}
   #keepBtn{background:#191713;color:#f6f0df;border:none}
   #stopBtn{background:transparent;color:#191713;border:1.5px solid #191713}
+
+  /* iPhone SE / small phones (375px and under) */
+  @media (max-width:400px){
+    .card{padding:44px 22px 76px}
+    .big{font-size:clamp(25px,7.8vw,32px)}
+    .serif{font-size:clamp(23px,7vw,30px)}
+    .small{font-size:15.5px;line-height:1.5;margin-top:14px}
+    .huge{font-size:clamp(48px,15vw,72px)}
+    .step{font-size:clamp(19px,5.6vw,24px)}
+    .dose{font-size:clamp(38px,12vw,56px)}
+    .rail{right:10px;bottom:calc(80px + env(safe-area-inset-bottom));gap:16px}
+    .rail button{width:48px;height:48px;font-size:20px}
+    #xp{left:14px;font-size:11px}
+    .card.photo .cap{left:20px;right:74px;bottom:calc(28px + env(safe-area-inset-bottom))}
+    .card.photo .cap .t{font-size:19px}
+    .hearts{font-size:44px;gap:12px}
+    .orbit{width:168px;height:168px;margin-bottom:26px}
+    .bars{height:140px}
+    .choice{font-size:16px;padding:14px 16px}
+    #still{padding:26px}
+    #still h2{font-size:34px}
+  }
 </style>
 </head>
 <body>
