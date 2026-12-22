@@ -198,24 +198,29 @@ def nasa_photo_items(now):
 
 PHOTO_QUERIES = {
     "food": (["cheeseburger", "tacos al pastor", "ramen bowl"], 6),
-    "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari"], 4),
-    "jet": (["F-22 Raptor", "F-35 Lightning"], 3),
-    "animal": (["lion", "tiger", "elephant", "wolf"], 4),
-    # Ladies: vintage posters + real-life beach/bikini photos. Curated queries
-    # only, tasteful, adult, free-licensed — nothing explicit.
-    "pinup": (["Gil Elvgren", "nose art", "bikini beach", "swimsuit model",
-               "bikini"], 6),
+    "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 6),
+    "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 5),
+    "animal": (["lion", "tiger", "elephant", "wolf"], 5),
+    # Ladies: REAL photos only (no drawings/paintings/posters), tasteful
+    # beach/bikini, adult, free-licensed — nothing explicit.
+    "pinup": (["bikini beach", "swimsuit model", "bikini", "woman beach",
+               "beach volleyball woman"], 8),
+    # Famous art, public domain, with title + credit info on the card.
+    "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
+             "Hokusai", "Rembrandt painting", "Gustav Klimt"], 6),
 }
 PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                "diagram", "map of", "logo", "screenshot", "line drawing",
                "portrait of", "painting", "museum", "statue", "sculpture",
                "illustration", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari"]
-# pin-up posters ARE illustrations/paintings — exempt that slot from art blocks
+PHOTO_BLOCK_ART = ["nude", "naked", "porn", "erotic", "explicit", "diagram", "map of", "logo"]
+# ladies slot blocks drawings/paintings — real photos only
 PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                      "nsdap", "badge", "catalog", "metal", "coin", "stamp",
                      "child", "children", "teen", "minor", "young girl",
                      "little girl", "schoolgirl", "baby", "toddler",
-                     "portrait of old", "painting", "museum"]
+                     "portrait of old", "painting", "museum", "drawing", "illustration",
+                     "poster", "elvgren", "nose art", "vintage", "cartoon", "anime"]
 
 
 def _commons_search(query, rng, limit=24):
@@ -262,7 +267,8 @@ def _commons_photos(cat, queries, cap, now, rng):
             low = title.lower()
             if max(w, h) < 1000 or not info.get("thumburl"):
                 continue
-            blocks = PHOTO_BLOCK_PINUP if cat == "pinup" else PHOTO_BLOCK
+            blocks = (PHOTO_BLOCK_PINUP if cat == "pinup"
+                      else PHOTO_BLOCK_ART if cat == "art" else PHOTO_BLOCK)
             if any(b in low for b in blocks) or low in seen_titles:
                 continue
             seen_titles.add(low)
@@ -280,7 +286,7 @@ def _commons_photos(cat, queries, cap, now, rng):
                 "_portrait": 1 if h > w else 0,
             })
     rng.shuffle(pool)
-    pool.sort(key=lambda x: -(x["_portrait"] + (2 * x.get("_pd", 0) if cat == "pinup" and x.get("_q", 9) < 2 else 0)))
+    pool.sort(key=lambda x: -x["_portrait"])
     # round-robin across queries so one query can't fill the whole slot
     picked, per_q = [], {}
     for it in pool:
@@ -348,8 +354,9 @@ def photo_items(now):
     import random
     rng = random.Random(now.strftime("%Y-%m-%d") + str(now.hour // 12))
     out = []
-    out += _nasa_photos("rocket", "rocket launch", 3, now, rng)
-    out += _nasa_photos("earth", "Earth from ISS", 2, now, rng)
+    out += _nasa_photos("rocket", "rocket launch", 4, now, rng)
+    out += _nasa_photos("rocket", "SpaceX Falcon launch", 3, now, rng)
+    out += _nasa_photos("earth", "Earth from ISS", 3, now, rng)
     for cat, (queries, cap) in PHOTO_QUERIES.items():
         try:
             got = _commons_photos(cat, queries, cap, now, rng)

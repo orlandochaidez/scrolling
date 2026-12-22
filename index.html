@@ -180,7 +180,6 @@ const CARDS = [
 {c:"math",t:"quiz",big:"23 people in a room. Chance two share a birthday?",choices:["About 10%","About 25%","About 50%"],right:2,small:"It only takes 23 people for a coin-flip chance. There are 253 pairs in the room — that’s what sneaks up on you."},
 {c:"science",t:"fact",big:"Sharks are older than trees.",small:"Sharks showed up around 450 million years ago. Trees didn’t arrive for another 60 million years."},
 {c:"money",t:"fact",big:"The Rule of 72.",small:"Divide 72 by your yearly return and you get roughly how many years to double your money. 8% a year → double in about 9 years."},
-{c:"quote",t:"quote",text:"“Who is wise? One who learns from every person.”",author:"Pirkei Avot 4:1"},
 {c:"nature",t:"fact",big:"Wombats poop cubes.",small:"Their intestines shape it that way. The cubes stack without rolling away, so they mark territory better."},
 {c:"ai",t:"fact",big:"“Temperature” is an AI’s randomness dial.",small:"Low temperature: safe, predictable answers. High temperature: wilder, more creative, more likely to say something crazy."},
 {c:"history",t:"fact",big:"Oxford is older than the Aztec Empire.",small:"Teaching started at Oxford by 1096. Tenochtitlan, the Aztec capital, was founded in 1325."},
@@ -193,20 +192,17 @@ const CARDS = [
 {c:"money",t:"fact",big:"Profit isn’t cash.",small:"A business can be “profitable” on paper and still die because the actual money hasn’t arrived yet. Cash flow is the heartbeat."},
 {c:"nature",t:"fact",big:"A banana is a berry. A strawberry isn’t.",small:"Botanically speaking. Berries grow from one flower with one ovary — bananas qualify, strawberries don’t."},
 {c:"math",t:"fact",big:"20% of 50 = 50% of 20.",small:"Percentages flip. So if 8% of 25 looks hard, do 25% of 8 instead. Same answer: 2."},
-{c:"quote",t:"quote",text:"“If I am not for myself, who will be for me? And if I am only for myself, what am I? And if not now, when?”",author:"Hillel, Pirkei Avot 1:14"},
 {c:"space",t:"bignum",num:8,suffix:" min",big:"for sunlight to reach you.",small:"The light hitting your face left the Sun about 8 minutes and 20 seconds ago. You’re always seeing the past."},
 {c:"ai",t:"fact",big:"A “token” is how AI reads.",small:"Not quite words — chunks of text. “Unbelievable” might be three tokens. The AI only ever sees tokens, never letters."},
 {c:"history",t:"fact",big:"Cleopatra lived closer to the iPhone than to the Great Pyramid.",small:"The pyramid was built around 2560 BC. Cleopatra died in 30 BC. The iPhone launched in 2007 — she’s nearer to us."},
 {c:"science",t:"fact",big:"The Eiffel Tower grows in summer.",small:"Heat expands the iron, and the tower gets up to about 15 cm taller on hot days."},
 {c:"math",t:"steps",big:"111,111,111²",steps:["Count up…","…then count back down"],answer:"12,345,678,987,654,321",small:"Squaring a row of ones always makes this staircase."},
-{c:"quote",t:"quote",text:"“It is not your duty to finish the work, but neither are you free to desist from it.”",author:"Rabbi Tarfon, Pirkei Avot 2:16"},
 {c:"money",t:"bars",big:"Same money. Different start.",bars:[{h:100,label:"Start at 25"},{h:45,label:"Start at 35"}],small:"Investing the same amount monthly at 8% to age 65 — starting 10 years earlier ends with roughly double. Time does the heavy lifting.",alt:1},
 {c:"nature",t:"fact",big:"Sea otters hold hands while they sleep.",small:"So they don’t drift away from each other. They also wrap themselves in kelp like a seatbelt."},
 {c:"ai",t:"fact",big:"Training and using AI are two different jobs.",small:"Training is the expensive part — months of supercomputers learning patterns. Using it afterward, called inference, is comparatively cheap and instant."},
 {c:"body",t:"fact",big:"You were born with ~300 bones.",small:"As an adult you have 206. They don’t disappear — they fuse together as you grow."},
 {c:"math",t:"quiz",big:"You switch doors on Monty Hall. Your chance of winning?",choices:["Still 1 in 3","1 in 2","2 in 3"],right:2,small:"Your first pick was probably wrong (2 of 3 doors are goats). Switching wins whenever your first pick was wrong — so 2 times out of 3."},
 {c:"space",t:"fact",big:"Saturn would float.",small:"It’s mostly hydrogen and helium, with an average density lower than water. You’d just need a big enough bathtub."},
-{c:"quote",t:"quote",text:"“The first principle is that you must not fool yourself — and you are the easiest person to fool.”",author:"Richard Feynman"},
 {c:"science",t:"fact",big:"Mammoths were alive while the pyramids were being built.",small:"The last woolly mammoths survived on Wrangel Island until about 1700 BC — centuries after the Great Pyramid went up."},
 {c:"ai",t:"fact",big:"Embeddings turn meaning into a map.",small:"Words and ideas become points in space. Similar meanings sit close together — “king” near “queen,” “Paris” near “France.” That map is how AI “gets” context."},
 {c:"money",t:"fact",big:"Sunk cost is a trap.",small:"Money already spent is gone whether you continue or quit. The only question that matters: is the next dollar worth it?"},
@@ -221,7 +217,6 @@ const CARDS = [
 {c:"money",t:"fact",big:"Make something people want.",small:"The whole startup game in five words. Distribution and cleverness matter, but nothing rescues a product nobody wants."},
 {c:"nature",t:"fact",big:"Trees warn each other.",small:"When insects attack, some trees release chemicals that tell neighbors to make their leaves taste worse. The forest talks, just slowly."},
 {c:"ai",t:"fact",big:"Attention is the idea that changed everything.",small:"The transformer architecture lets a model weigh which earlier words matter most for the next one. That one idea is under almost every modern AI."},
-{c:"quote",t:"quote",text:"“Imagination is more important than knowledge.”",author:"Albert Einstein"},
 {c:"science",t:"fact",big:"Australia is wider than the Moon.",small:"Australia stretches about 4,000 km east to west. The Moon’s diameter is about 3,474 km."},
 {c:"math",t:"fact",big:"The 9 times table hides a pattern.",small:"9, 18, 27, 36, 45… the digits always add up to 9. And the tens count up while the ones count down."},
 {c:"history",t:"fact",big:"The first oranges weren’t orange.",small:"Southeast Asian oranges were green. The orange color came later, from crossbreeding with pomelos and mandarins."},
@@ -247,6 +242,43 @@ const CARDS = [
 {c:"history",t:"fact",big:"The Sahara is about the size of the United States.",small:"Roughly 9.2 million square kilometers of desert. Maps shrink Africa badly — it’s far bigger than it looks."},
 {c:"money",t:"fact",big:"Opportunity cost is the real price.",small:"Every yes is a no to something else. The cost of an hour, a dollar, or a year is the best other thing it could have done."},
 {c:"quote",t:"quote",text:"“Whether you think you can or you think you can’t, you’re right.”",author:"Henry Ford"},
+{c:"quote",t:"quote",text:"“The unexamined life is not worth living.”",author:"Socrates"},
+{c:"quote",t:"quote",text:"“No man ever steps in the same river twice, for it’s not the same river and he’s not the same man.”",author:"Heraclitus"},
+{c:"quote",t:"quote",text:"“The beginning is the most important part of the work.”",author:"Plato"},
+{c:"quote",t:"quote",text:"“The whole is greater than the sum of its parts.”",author:"Aristotle"},
+{c:"quote",t:"quote",text:"“Death is nothing to us. When we exist, death is not; and when death exists, we are not.”",author:"Epicurus"},
+{c:"quote",t:"quote",text:"“A room without books is like a body without a soul.”",author:"Cicero"},
+{c:"quote",t:"quote",text:"“Wealth is the slave of a wise man. The master of a fool.”",author:"Seneca"},
+{c:"quote",t:"quote",text:"“The big money is not in the buying and selling, but in the waiting.”",author:"Charlie Munger"},
+{c:"quote",t:"quote",text:"“Make something people want.”",author:"Paul Graham"},
+{c:"quote",t:"quote",text:"“Stay hungry, stay foolish.”",author:"Steve Jobs"},
+{c:"quote",t:"quote",text:"“Knowing is not enough, we must apply. Willing is not enough, we must do.”",author:"Bruce Lee"},
+{c:"quote",t:"quote",text:"“Don’t count the days, make the days count.”",author:"Muhammad Ali"},
+{c:"quote",t:"quote",text:"“Rest at the end, not in the middle.”",author:"Kobe Bryant"},
+{c:"quote",t:"quote",text:"“Find out who you are and do it on purpose.”",author:"Dolly Parton"},
+{c:"trivia",t:"quiz",big:"What’s the capital of Australia?",choices:["Sydney","Canberra","Melbourne"],right:1,small:"Canberra — built on purpose as a compromise because Sydney and Melbourne both wanted the job."},
+{c:"trivia",t:"quiz",big:"How many bones in an adult human body?",choices:["186","206","256"],right:1,small:"206. You were born with about 300 — many fuse together as you grow."},
+{c:"trivia",t:"quiz",big:"Chemical symbol for gold?",choices:["Gd","Go","Au"],right:2,small:"Au, from aurum, Latin for gold. The periodic table is full of Latin leftovers."},
+{c:"trivia",t:"quiz",big:"Which planet is closest to the Sun?",choices:["Venus","Mercury","Mars"],right:1,small:"Mercury. It’s also the smallest planet — barely bigger than our Moon."},
+{c:"trivia",t:"quiz",big:"What’s the largest ocean on Earth?",choices:["Atlantic","Indian","Pacific"],right:2,small:"The Pacific covers about a third of Earth’s whole surface — bigger than all land combined."},
+{c:"trivia",t:"quiz",big:"How fast is light, roughly?",choices:["300 km/s","30,000 km/s","300,000 km/s"],right:2,small:"About 300,000 km every second. Light from the Sun still takes 8 minutes to reach you."},
+{c:"trivia",t:"quiz",big:"Most abundant element in the universe?",choices:["Oxygen","Hydrogen","Carbon"],right:1,small:"Hydrogen — about 75% of all normal matter. Stars are basically hydrogen furnaces."},
+{c:"trivia",t:"quiz",big:"First human in space?",choices:["Neil Armstrong","Yuri Gagarin","Buzz Aldrin"],right:1,small:"Yuri Gagarin, 1961, one orbit in 108 minutes. Armstrong’s Moon walk came 8 years later."},
+{c:"trivia",t:"fact",big:"Bananas are berries. Strawberries aren’t.",small:"Botanically, a berry comes from one flower with seeds inside the flesh. Bananas qualify. Strawberries don’t."},
+{c:"trivia",t:"fact",big:"Oxford University is older than the Aztec Empire.",small:"Teaching started at Oxford in 1096. The Aztec capital Tenochtitlan was founded in 1325."},
+{c:"trivia",t:"fact",big:"Cleopatra lived closer to the iPhone than to the pyramids.",small:"The Great Pyramid was already about 2,500 years old when she was born. She’s only about 2,000 years before us."},
+{c:"trivia",t:"fact",big:"Sharks are older than trees.",small:"Sharks showed up around 450 million years ago. The first trees, about 390 million. Sharks predate forests."},
+{c:"trivia",t:"fact",big:"The Eiffel Tower grows in summer.",small:"Heat expands the iron, making it up to about 15 cm taller on hot days. It also leans slightly away from the Sun."},
+{c:"trivia",t:"fact",big:"A day on Venus is longer than its year.",small:"Venus spins so slowly that one full rotation takes longer than its trip around the Sun."},
+{c:"trivia",t:"fact",big:"Nintendo started in 1889.",small:"It sold handmade playing cards for decades before video games existed."},
+{c:"trivia",t:"fact",big:"Sea otters hold hands while sleeping.",small:"It keeps them from drifting apart. They also wrap themselves in kelp like an anchor blanket."},
+{c:"trivia",t:"fact",big:"Lightning is hotter than the Sun’s surface.",small:"A bolt hits about 30,000°C — roughly five times hotter than the Sun’s visible surface."},
+{c:"trivia",t:"fact",big:"Sloths can hold their breath longer than dolphins.",small:"Sloths slow their heart rate and can stay under up to 40 minutes. Dolphins surface about every 10."},
+{c:"trivia",t:"fact",big:"The Moon is drifting away from us.",small:"About 3.8 cm a year — the same speed your fingernails grow. Days used to be much shorter."},
+{c:"trivia",t:"fact",big:"Polar bears have black skin.",small:"Their fur isn’t white either — it’s translucent and hollow, scattering light so it looks white."},
+{c:"trivia",t:"fact",big:"You share about 60% of your DNA with a banana.",small:"Life reuses the same basic machinery everywhere. The differences are in how the instructions get read."},
+{c:"trivia",t:"fact",big:"LEGO makes the most tires on Earth.",small:"Hundreds of millions of tiny tires a year — more than any real tire company, just much smaller."},
+{c:"trivia",t:"reveal",big:"What animal has blue blood?",btn:"Tap to reveal",answer:"The octopus.",small:"Its blood uses copper instead of iron to carry oxygen, which turns it blue. It also has three hearts."},
 ];
 
 const WORKOUTS = [
@@ -335,8 +367,8 @@ function pickSpecials(){
   const byCat = {};
   newsItems.forEach(it=>{ (byCat[it.c] = byCat[it.c]||[]).push(it); });
   Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
-  const quota = {hn:5, ai:3, science:3, money:3, world:2, weed:2, history:2, space:2, tech:2,
-                 food:3, car:2, rocket:2, jet:1, animal:2, earth:2, pinup:4};
+  const quota = {hn:4, ai:2, science:2, money:2, world:1, weed:1, history:2, space:1, tech:1,
+                 food:4, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:6, art:5};
   const picked = [];
   Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
   const workouts = shuffle(WORKOUTS).slice(0,4).map(w=>({
@@ -354,7 +386,8 @@ function makeDeck(){
   const deck = []; let si = 0;
   base.forEach((it,i)=>{
     deck.push(it);
-    if ((i+1) % 4 === 0 && si < specials.length) deck.push(specials[si++]);
+    const due = Math.round((i+1) * specials.length / base.length);
+    while (si < due && si < specials.length) deck.push(specials[si++]);
     if ((i+1) % 25 === 0) deck.push(waterItem(i));
   });
   while (si < specials.length) deck.push(specials[si++]);
@@ -458,8 +491,21 @@ function endHTML(){
     ${S.saves.length ? `<button class="big-btn anim d3" id="savedBtn" style="background:transparent;color:#191713;border:1.5px solid #191713">Review saved (${S.saves.length})</button>` : ""}
   </section>`;
 }
-let totalCards = 0;
-function build(deck){
+let totalCards = 0, currentDeck = null;
+const SPOT_KEY = "scrolling-spot-v1";
+function saveSpot(idx){
+  if (!currentDeck) return;
+  try { localStorage.setItem(SPOT_KEY, JSON.stringify(
+    {deck: currentDeck, idx: idx, activeSec: activeSec, sessionCards: sessionCards, at: Date.now()})); } catch(e){}
+}
+function loadSpot(){
+  try {
+    const s = JSON.parse(localStorage.getItem(SPOT_KEY) || "null");
+    if (s && s.deck && s.deck.length && s.idx > 0 && Date.now() - s.at < 36*3600*1000) return s;
+  } catch(e){}
+  return null;
+}
+function build(deck, startIdx, keepSpot){
   let html = "";
   deck.forEach((it,i)=>{
     html += cardHTML(it, i);
@@ -468,8 +514,10 @@ function build(deck){
   html += endHTML();
   feed.innerHTML = html;
   totalCards = deck.length;
-  feed.scrollTop = 0;
+  currentDeck = keepSpot === false ? null : deck;
+  deck.forEach(it=>allItems[it.id]=it);
   wire(); observe(); xpText();
+  feed.scrollTop = (startIdx || 0) * feed.clientHeight;
   prog.style.width = "0%";
 }
 function countUp(el){
@@ -514,7 +562,7 @@ function observe(){
       const idx = [...feed.children].indexOf(card);
       prog.style.width = (totalCards ? Math.min(100,(idx+1)/(totalCards+1)*100) : 0) + "%";
       if (card !== lastCardEl){
-        lastCardEl = card; sessionCards++; xpText();
+        lastCardEl = card; sessionCards++; xpText(); saveSpot(idx);
         if (stillDue && !card.dataset.end) setTimeout(showStill, 700);
       }
       const id = card.dataset.id;
@@ -584,12 +632,15 @@ function wire(){
     if (pop){ pop.style.animation = "none"; void pop.offsetWidth; pop.style.animation = ""; }
   }));
   const again = document.getElementById("againBtn");
-  if (again) again.addEventListener("click", ()=> build(makeDeck()));
+  if (again) again.addEventListener("click", ()=>{
+    try { localStorage.removeItem(SPOT_KEY); } catch(e){}
+    sessionCards = 0; build(makeDeck());
+  });
   const savedBtn = document.getElementById("savedBtn");
   if (savedBtn) savedBtn.addEventListener("click", ()=>{
     const items = S.saves.map(id=>allItems[id] || S.savedItems[id]).filter(Boolean);
     items.forEach(it=>allItems[it.id]=it);
-    if (items.length) build(shuffle(items));
+    if (items.length) build(shuffle(items), 0, false);
   });
 }
 let lastTap = 0;
@@ -626,7 +677,11 @@ async function loadNews(){
     });
   } catch(e){ /* offline or local file — base deck still works */ }
 }
-loadNews().then(()=> build(makeDeck()));
+loadNews().then(()=>{
+  const spot = loadSpot();
+  if (spot){ activeSec = spot.activeSec || 0; sessionCards = spot.sessionCards || 0; build(spot.deck, spot.idx); }
+  else build(makeDeck());
+});
 
 </script>
 </body>
