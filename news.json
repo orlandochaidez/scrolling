@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T06:28:17.489502+00:00",
+ "generated_at": "2026-12-22T06:35:28.366635+00:00",
  "items": [
   {
    "t": "news",
    "c": "hn",
    "title": "\"I can't give you that tokenizer\"",
    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "summary": "1568 points · 472 comments on Hacker News",
+   "summary": "1585 points · 477 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-21T23:34:20Z"
   },
@@ -15,7 +15,7 @@
    "c": "hn",
    "title": "Opus 5.6 and Sonnet 5.6",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "summary": "1110 points · 1245 comments on Hacker News",
+   "summary": "1111 points · 1249 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-21T19:36:02Z"
   },
@@ -24,7 +24,7 @@
    "c": "hn",
    "title": "Pi Roam",
    "url": "https://pi.dev/roam",
-   "summary": "769 points · 218 comments on Hacker News",
+   "summary": "771 points · 218 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-21T17:05:56Z"
   },
@@ -33,7 +33,7 @@
    "c": "hn",
    "title": "Upload your agent logs to accelerate open-source LLM research",
    "url": "https://commontraces.org/",
-   "summary": "626 points · 233 comments on Hacker News",
+   "summary": "627 points · 236 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-21T19:52:37Z"
   },
@@ -51,7 +51,7 @@
    "c": "hn",
    "title": "Google Antigravity on Android and iOS",
    "url": "https://antigravity.google/blog/antigravity-mobile/",
-   "summary": "449 points · 148 comments on Hacker News",
+   "summary": "450 points · 148 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-21T17:48:14Z"
   },
@@ -60,7 +60,7 @@
    "c": "hn",
    "title": "Kimi K3.2 Flash",
    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "summary": "393 points · 91 comments on Hacker News",
+   "summary": "399 points · 92 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-22T02:10:43Z"
   },
@@ -69,18 +69,9 @@
    "c": "hn",
    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
    "url": "https://twitter.com/littmath/status/2135122318204526837",
-   "summary": "372 points · 76 comments on Hacker News",
+   "summary": "375 points · 77 comments on Hacker News",
    "source": "Hacker News",
    "published": "2026-12-21T23:59:00Z"
-  },
-  {
-   "t": "news",
-   "c": "hn",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "summary": "355 points · 165 comments on Hacker News",
-   "source": "Hacker News",
-   "published": "2026-12-21T13:56:21Z"
   },
   {
    "t": "news",
@@ -93,12 +84,30 @@
   },
   {
    "t": "news",
+   "c": "hn",
+   "title": "Darktable 5.8",
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+   "summary": "299 points · 73 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T14:25:54Z"
+  },
+  {
+   "t": "news",
    "c": "ai",
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "source": "OpenAI",
    "published": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "published": "2026-12-21T06:00:00+00:00"
   },
   {
    "t": "news",
@@ -115,15 +124,6 @@
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "source": "OpenAI",
-   "published": "2026-12-21T00:00:00+00:00"
-  },
-  {
-   "t": "news",
-   "c": "ai",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "source": "OpenAI",
    "published": "2026-12-21T00:00:00+00:00"
   },
@@ -153,6 +153,33 @@
    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of…",
    "source": "MIT Tech Review",
    "published": "2026-12-21T10:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": "",
+   "source": "DeepMind",
+   "published": "2026-12-16T20:03:38+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "summary": "",
+   "source": "DeepMind",
+   "published": "2026-12-16T16:00:35+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "summary": "",
+   "source": "DeepMind",
+   "published": "2026-12-15T18:01:30+00:00"
   },
   {
    "t": "news",
@@ -562,29 +589,29 @@
   {
    "t": "news",
    "c": "tech",
+   "title": "Raycast Agents",
+   "url": "https://www.producthunt.com/products/raycast",
+   "summary": "Run Claude Code and Codex in one Mac app Discussion | Link",
+   "source": "Product Hunt",
+   "published": "2026-12-20T10:44:55-08:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "Readwise Books",
+   "url": "https://www.producthunt.com/products/readwise",
+   "summary": "Buy, read, and track all your books in one beautiful place Discussion | Link",
+   "source": "Product Hunt",
+   "published": "2026-12-20T18:53:07-08:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
    "title": "A1152 Mouse Performance",
    "url": "https://www.producthunt.com/products/a1152-mouse-performance",
    "summary": "Bring your 20-year-old wired Apple Mouse up to speed Discussion | Link",
    "source": "Product Hunt",
    "published": "2026-12-20T20:19:55-08:00"
-  },
-  {
-   "t": "news",
-   "c": "tech",
-   "title": "Add to Sheets for Chrome",
-   "url": "https://www.producthunt.com/products/add-to-sheets",
-   "summary": "Save to Google Sheets without switching tabs Discussion | Link",
-   "source": "Product Hunt",
-   "published": "2026-12-20T07:19:18-08:00"
-  },
-  {
-   "t": "news",
-   "c": "tech",
-   "title": "WhatsUp",
-   "url": "https://www.producthunt.com/products/whatsup",
-   "summary": "Find the AI agent making your Mac run hot Discussion | Link",
-   "source": "Product Hunt",
-   "published": "2026-12-20T12:03:32-08:00"
   },
   {
    "t": "photo",
@@ -664,7 +691,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tacos_al_Pastor_and_Champurrado_from_a_Taco_Truck_in_Los_Angeles.jpg/1280px-Tacos_al_Pastor_and_Champurrado_from_a_Taco_Truck_in_Los_Angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Natecation · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -674,7 +701,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Typische_Tacos_al_pastor_un_Mexiko_Stadt.jpg/1280px-Typische_Tacos_al_pastor_un_Mexiko_Stadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Ischg · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -684,7 +711,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Prawns_Ramen_Bowl.jpg/1280px-Prawns_Ramen_Bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Ranjithraj · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -694,7 +721,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_bowl_of_ramen_in_Osaka%2C_Japan.jpg/1280px-A_bowl_of_ramen_in_Osaka%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Joli Rumi · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -704,7 +731,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grilled_Cheese_Cheeseburger_Double_-_Wendy%27s_2025-11-21.jpg/1280px-Grilled_Cheese_Cheeseburger_Double_-_Wendy%27s_2025-11-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Andy Li · CC0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -714,7 +741,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cheeseburger_closeup.jpg/1280px-Cheeseburger_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Amin · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -724,7 +751,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2017_Ferrari_Laferrari_Aperta.jpg/1280px-2017_Ferrari_Laferrari_Aperta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Calreyn88 · CC BY 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -734,7 +761,7 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Geneva_MotorShow_2013_-_Ferrari_LaFerrari_front_light.jpg/1280px-Geneva_MotorShow_2013_-_Ferrari_LaFerrari_front_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Clément Bucco-Lechat · CC BY-SA 3.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -744,77 +771,47 @@
    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bugatti_Chiron_at_Plaza_Ath%C3%A9n%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "credit": "Mathious Ier · CC0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
    "c": "car",
-   "title": "Bugatti Chiron With Lights",
-   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_With_Lights.jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bugatti_Chiron_With_Lights.jpg/1280px-Bugatti_Chiron_With_Lights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "MrWalkr · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "Lamborghini Huracán Performante at IAA 2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Performante_at_IAA_2017_by_Nicolas_V%C3%B6lcker.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamborghini_Hurac%C3%A1n_Performante_at_IAA_2017_by_Nicolas_V%C3%B6lcker.jpg/1280px-Lamborghini_Hurac%C3%A1n_Performante_at_IAA_2017_by_Nicolas_V%C3%B6lcker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Nicolas Völcker · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
    "c": "jet",
-   "title": "Kraków 2026 Lockheed Martin F-35 Lightning II (1)",
-   "url": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_(1).jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_%281%29.jpg/1280px-Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "Januszk57 · CC BY-SA 4.0 · Wikimedia Commons",
+   "title": "F-22 Raptor RIAT 1174",
+   "url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_RIAT_1174.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/F-22_Raptor_RIAT_1174.jpg/1280px-F-22_Raptor_RIAT_1174.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Łukasz Golowanow , Konflikty.pl · Attribution · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
    "c": "jet",
-   "title": "56th Fighter Wing F-35 Lightning II",
-   "url": "https://commons.wikimedia.org/wiki/File:56th_Fighter_Wing_F-35_Lightning_II.jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/56th_Fighter_Wing_F-35_Lightning_II.jpg/1280px-56th_Fighter_Wing_F-35_Lightning_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "Airman 1st Class Mason Hargrove · Public domain · Wikimedia Commons",
+   "title": "Lockheed Martin F-22A Raptor JSOH",
+   "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-22A_Raptor_JSOH.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lockheed_Martin_F-22A_Raptor_JSOH.jpg/1280px-Lockheed_Martin_F-22A_Raptor_JSOH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Rob Shenk from Great Falls, VA, USA · CC BY-SA 2.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
    "c": "jet",
-   "title": "F-22 Raptor edit1 (cropped again)",
-   "url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped_again).jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/F-22_Raptor_edit1_%28cropped_again%29.jpg/1280px-F-22_Raptor_edit1_%28cropped_again%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "F-22_Raptor.JPG : Master Sgt. Andy… · Public domain · Wikimedia Commons",
+   "title": "USAF F-22A Raptor Aviation Nation 2017",
+   "url": "https://commons.wikimedia.org/wiki/File:USAF_F-22A_Raptor_Aviation_Nation_2017.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/USAF_F-22A_Raptor_Aviation_Nation_2017.jpg/1280px-USAF_F-22A_Raptor_Aviation_Nation_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Noah Wulf · CC BY-SA 3.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
-  },
-  {
-   "t": "photo",
-   "c": "animal",
-   "title": "Wolf and Fox Hunt MET LC-10 73-3",
-   "url": "https://commons.wikimedia.org/wiki/File:Wolf_and_Fox_Hunt_MET_LC-10_73-3.jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wolf_and_Fox_Hunt_MET_LC-10_73-3.jpg/1280px-Wolf_and_Fox_Hunt_MET_LC-10_73-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "Peter Paul Rubens · CC0 · Wikimedia Commons",
-   "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
-  },
-  {
-   "t": "photo",
-   "c": "animal",
-   "title": "Ma Durga Lion (Kiddish)",
-   "url": "https://commons.wikimedia.org/wiki/File:Ma_Durga_Lion_(Kiddish).jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ma_Durga_Lion_%28Kiddish%29.jpg/1280px-Ma_Durga_Lion_%28Kiddish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "HridoyKundu · CC0 · Wikimedia Commons",
-   "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
-  },
-  {
-   "t": "photo",
-   "c": "animal",
-   "title": "Bengal tiger in Sanjay Dubri Tiger Reserve",
-   "url": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_05.jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_05.jpg/1280px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "Tisha Mukherjee · CC BY-SA 4.0 · Wikimedia Commons",
-   "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -824,7 +821,37 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg/1280px-Lion_%28Panthera_leo%29_male_6y.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "Kalahari lion (Panthera leo) male cub 4 months",
+   "url": "https://commons.wikimedia.org/wiki/File:Kalahari_lion_(Panthera_leo)_male_cub_4_months.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kalahari_lion_%28Panthera_leo%29_male_cub_4_months.jpg/1280px-Kalahari_lion_%28Panthera_leo%29_male_cub_4_months.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:35:28.366635+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "Ma Durga Lion (Kiddish)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ma_Durga_Lion_(Kiddish).jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ma_Durga_Lion_%28Kiddish%29.jpg/1280px-Ma_Durga_Lion_%28Kiddish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "HridoyKundu · CC0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:35:28.366635+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "011 The lion king Tryggve in the Serengeti National Park Photo",
+   "url": "https://commons.wikimedia.org/wiki/File:011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
@@ -834,27 +861,27 @@
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nose_art_%22Woman_on_the_Moon%22_on_an_A-4_%28V-2%29_replica_in_Peenem%C3%BCnde.jpg/1280px-Nose_art_%22Woman_on_the_Moon%22_on_an_A-4_%28V-2%29_replica_in_Peenem%C3%BCnde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credit": "Siarhei Besarab · Public domain · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
    "c": "pinup",
-   "title": "A view of the nose of an F-14 Tomcat aircraft with shark's teeth and eyes painted on it…",
-   "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_nose_of_an_F-14_Tomcat_aircraft_with_shark%27s_teeth_and_eyes_painted_on_it_to_symbolize_Carrier_Air_Wing_15_(CVW-15),_based_aboard_the_aircraft_carrier_USS_KITTY_HAWK_(CV-63).jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/A_view_of_the_nose_of_an_F-14_Tomcat_aircraft_with_shark%27s_teeth_and_eyes_painted_on_it_to_symbolize_Carrier_Air_Wing_15_%28CVW-15%29%2C_based_aboard_the_aircraft_carrier_USS_KITTY_HAWK_%28CV-63%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "TSGT Rob Marshall · Public domain · Wikimedia Commons",
+   "title": "Nose Art - Hell's Belles",
+   "url": "https://commons.wikimedia.org/wiki/File:Nose_Art_-_Hell%27s_Belles.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Nose_Art_-_Hell%27s_Belles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Universal Studios · Public domain · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   },
   {
    "t": "photo",
    "c": "pinup",
-   "title": "'Lightbulb moment,' passion for aircraft gives opportunity to reenergize nose art…",
-   "url": "https://commons.wikimedia.org/wiki/File:%27Lightbulb_moment,%27_passion_for_aircraft_gives_opportunity_to_reenergize_nose_art_heritage_of_100th_BG_(6534792).jpg",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%27Lightbulb_moment%2C%27_passion_for_aircraft_gives_opportunity_to_reenergize_nose_art_heritage_of_100th_BG_%286534792%29.jpg/1280px-%27Lightbulb_moment%2C%27_passion_for_aircraft_gives_opportunity_to_reenergize_nose_art_heritage_of_100th_BG_%286534792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credit": "U.S. Air Force photo by Karen… · Public domain · Wikimedia Commons",
+   "title": "B-25 Briefing Time",
+   "url": "https://commons.wikimedia.org/wiki/File:B-25_Briefing_Time.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/B-25_Briefing_Time.jpg/1280px-B-25_Briefing_Time.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Jacobst at English Wikipedia · Public domain · Wikimedia Commons",
    "source": "Wikimedia Commons",
-   "published": "2026-12-22T06:28:17.489502+00:00"
+   "published": "2026-12-22T06:35:28.366635+00:00"
   }
  ]
 }
