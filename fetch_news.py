@@ -182,7 +182,7 @@ def nasa_photo_items(now):
     try:
         items = parse_feed(fetch("https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss"))
         for it in items[:6]:
-            if not it["image"] or blocked("earth", it["title"]):
+            if not it["image"] or blocked("earth", it["title"]) or any(b in it["title"].lower() for b in PHOTO_BLOCK):
                 continue
             out.append({
                 "t": "photo", "c": "earth", "title": it["title"], "url": it["url"],
