@@ -197,14 +197,14 @@ def nasa_photo_items(now):
 
 
 PHOTO_QUERIES = {
-    "food": (["cheeseburger", "tacos al pastor", "ramen bowl"], 6),
+    "food": (["cheeseburger", "tacos al pastor", "ramen bowl", "pizza", "sushi", "grilled steak"], 12),
     "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 6),
     "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 5),
     "animal": (["lion", "tiger", "elephant", "wolf"], 5),
     # Ladies: REAL photos only (no drawings/paintings/posters), tasteful
     # beach/bikini, adult, free-licensed — nothing explicit.
     "pinup": (["bikini beach", "swimsuit model", "bikini", "woman beach",
-               "beach volleyball woman"], 8),
+               "beach volleyball woman", "bikini model", "woman sunglasses beach"], 16),
     # Famous art, public domain, with title + credit info on the card.
     "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
              "Hokusai", "Rembrandt painting", "Gustav Klimt"], 6),
@@ -220,7 +220,9 @@ PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "
                      "child", "children", "teen", "minor", "young girl",
                      "little girl", "schoolgirl", "baby", "toddler",
                      "portrait of old", "painting", "museum", "drawing", "illustration",
-                     "poster", "elvgren", "nose art", "vintage", "cartoon", "anime"]
+                     "poster", "elvgren", "nose art", "vintage", "cartoon", "anime",
+                     "naturist", "nudist", "fortepan", "mother", "kid", "newborn",
+                     "portrait", "puvis", "chavannes", "army", "gallery", "museum"]
 
 
 def _commons_search(query, rng, limit=24):

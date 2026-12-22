@@ -368,7 +368,7 @@ function pickSpecials(){
   newsItems.forEach(it=>{ (byCat[it.c] = byCat[it.c]||[]).push(it); });
   Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
   const quota = {hn:4, ai:2, science:2, money:2, world:1, weed:1, history:2, space:1, tech:1,
-                 food:4, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:6, art:5};
+                 food:8, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:12, art:5};
   const picked = [];
   Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
   const workouts = shuffle(WORKOUTS).slice(0,4).map(w=>({
