@@ -198,12 +198,12 @@ def nasa_photo_items(now):
 
 PHOTO_QUERIES = {
     "food": (["bacon cheeseburger", "tacos", "pizza", "grilled steak", "fried chicken", "ice cream sundae"], 40),
-    "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 8),
-    "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 6),
-    "animal": (["lion", "tiger", "elephant", "wolf"], 6),
+    "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 14),
+    "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 12),
+    "animal": (["lion", "tiger", "elephant", "wolf"], 10),
     # Famous art, public domain, with title + credit info on the card.
     "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
-             "Hokusai", "Rembrandt painting", "Gustav Klimt"], 8),
+             "Hokusai", "Rembrandt painting", "Gustav Klimt"], 14),
 }
 PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                "diagram", "map of", "logo", "screenshot", "line drawing",
@@ -211,7 +211,7 @@ PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish
                "illustration", "ariane", "prelaunch", "rollout", "festivities", "solar array", "window frame", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari", "musk", "elon", "conference", "keynote",
                "briefing", "interview", "symposium", "consortium", "press event",
                "media day", "town hall", "speech", "address at", "bife", "argentino",
-               "a la plancha", "tattoo", "inked", "body art", "franz marc", "durga"]
+               "a la plancha", "tattoo", "inked", "body art", "franz marc", "durga", "marc tiger"]
 PHOTO_BLOCK_ART = ["nude", "naked", "porn", "erotic", "explicit", "diagram", "map of", "logo"]
 # ladies slot blocks drawings/paintings — real photos only
 PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
@@ -396,11 +396,30 @@ def main():
     items = []
     seen = set()
 
+    # Fuzzy photo dedupe: same subject twice (two Andromedas, two Carinas,
+    # two Koenigseggs) reads as a dupe even with different titles/files.
+    GENERIC = {"nebula","galaxy","launch","rocket","earth","hubble",
+               "webb","james","telescope","spacex","falcon","heavy","lion","tiger",
+               "elephant","painting","portrait","image","photo","view","sees",
+               "taken","crew","expedition","station","space","famous","google",
+               "project","museum","woman","holding","during","german","indian"}
+    FUZZY_CATS = {"earth","rocket","car","jet","animal","art"}
+    kept_subjects = {}  # cat -> list of distinctive-word sets
+    def distinctive(title):
+        words = re.sub(r"[^a-z0-9]+", " ", title.lower()).split()
+        return {w for w in words if len(w) >= 6 and w not in GENERIC and not w.isdigit()}
+
     def add(it):
         key = (it.get("url") or it["title"]).lower().split("?")[0]
         tkey = "title:" + re.sub(r"[^a-z0-9]+", " ", it["title"].lower()).strip()
         if key in seen or tkey in seen:
             return False
+        if it.get("t") == "photo" and it.get("c") in FUZZY_CATS:
+            subj = distinctive(it["title"])
+            for prev in kept_subjects.get(it["c"], []):
+                if subj & prev:
+                    return False
+            kept_subjects.setdefault(it["c"], []).append(subj)
         seen.add(key); seen.add(tkey)
         items.append(it)
         return True
