@@ -371,6 +371,20 @@ function pickSpecials(){
   Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
   const quota = {hn:4, ai:2, science:2, money:2, world:1, weed:1, history:2, space:1, tech:1,
                  food:25, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:40, art:5};
+const MY_PICS = [
+  {id:"mypic-pizza1", t:"photo", c:"food", title:"Pepperoni, homemade", image:"img/pizza-pepperoni-1.jpg", credit:"📸 Orlando"},
+  {id:"mypic-pizza2", t:"photo", c:"food", title:"That crust though", image:"img/pizza-pepperoni-2.jpg", credit:"📸 Orlando"},
+  {id:"mypic-calzone", t:"photo", c:"food", title:"Cheese pull of the year", image:"img/calzone-cheese-pull.jpg", credit:"📸 Orlando"},
+  {id:"mypic-roses", t:"photo", c:"art", title:"Roses", image:"img/roses.jpg", credit:"📸 Orlando"},
+  {id:"mypic-fire", t:"photo", c:"art", title:"Oven fire", image:"img/oven-fire.jpg", credit:"📸 Orlando"},
+  {id:"mypic-pizza3", t:"photo", c:"food", title:"Cup-and-char pepperoni", image:"img/pizza-pepperoni-3.jpg", credit:"📸 Orlando"},
+  {id:"mypic-clown", t:"photo", c:"art", title:"Beach clown, balloon dog and all", image:"img/beach-clown.jpg", credit:"📸 Orlando"},
+  {id:"mypic-forest", t:"photo", c:"animal", title:"Mossy rocks in the woods", image:"img/forest-rocks.jpg", credit:"📸 Orlando"},
+  {id:"mypic-sunset", t:"photo", c:"earth", title:"Sky on fire", image:"img/sunset-fire-sky.jpg", credit:"📸 Orlando"},
+  {id:"mypic-beach", t:"photo", c:"earth", title:"Beach day", image:"img/beach-day.jpg", credit:"📸 Orlando"},
+  {id:"mypic-ocean", t:"photo", c:"earth", title:"Ocean from the cliff", image:"img/ocean-cliff.jpg", credit:"📸 Orlando"},
+  {id:"mypic-cactus", t:"photo", c:"animal", title:"Prickly pear", image:"img/cactus.jpg", credit:"📸 Orlando"}
+];
   const picked = [];
   Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
   picked.push(...MY_PICS);
