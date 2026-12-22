@@ -1,0 +1,860 @@
+{
+ "generated_at": "2026-12-22T06:28:17.489502+00:00",
+ "items": [
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "summary": "1568 points · 472 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T23:34:20Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "1110 points · 1245 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T19:36:02Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "summary": "769 points · 218 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T17:05:56Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "summary": "626 points · 233 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T19:52:37Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "summary": "606 points · 404 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T13:58:01Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "summary": "449 points · 148 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T17:48:14Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "summary": "393 points · 91 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-22T02:10:43Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "summary": "372 points · 76 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T23:59:00Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "summary": "355 points · 165 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T13:56:21Z"
+  },
+  {
+   "t": "news",
+   "c": "hn",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "summary": "299 points · 90 comments on Hacker News",
+   "source": "Hacker News",
+   "published": "2026-12-21T15:50:02Z"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "source": "OpenAI",
+   "published": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI",
+   "published": "2026-12-21T05:44:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "published": "2026-12-21T00:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
+   "published": "2026-12-21T00:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on…",
+   "source": "MIT Tech Review",
+   "published": "2026-12-21T19:26:41+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+   "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of…",
+   "source": "MIT Tech Review",
+   "published": "2026-12-21T13:10:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "ai",
+   "title": "The six worst technologies of 2026",
+   "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+   "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of…",
+   "source": "MIT Tech Review",
+   "published": "2026-12-21T10:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer…",
+   "source": "Quanta Magazine",
+   "published": "2026-12-21T16:25:56+00:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "Why Does Nature Rhyme?",
+   "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+   "source": "Quanta Magazine",
+   "published": "2026-12-18T14:37:27+00:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+   "source": "Quanta Magazine",
+   "published": "2026-12-16T14:55:43+00:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses,…",
+   "source": "ScienceDaily",
+   "published": "2026-12-21T03:45:11-05:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term…",
+   "source": "ScienceDaily",
+   "published": "2026-12-21T05:18:40-05:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+   "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent…",
+   "source": "ScienceDaily",
+   "published": "2026-12-21T06:10:21-05:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+   "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the…",
+   "source": "ScienceDaily",
+   "published": "2026-12-21T08:00:53-05:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
+   "url": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
+   "summary": "Two groups of ice age hunters in Wyoming — from cultures once thought to be separated by hundreds of years — may have overlapped at the same time and place, according to the discovery of spearpoints at the same site, a new study claims.…",
+   "source": "Live Science",
+   "published": "2026-12-21T19:30:43+00:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
+   "url": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage",
+   "summary": "This is the first ever footage of a humpback whale grieving its stillborn calf . The researchers started filming underwater after they spotted a membrane from the womb floating at the surface. They followed the mom and soon spotted the…",
+   "source": "Live Science",
+   "published": "2026-12-21T15:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "science",
+   "title": "'Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
+   "url": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe",
+   "summary": "When Richard Ellis started his career as an undergraduate in 1968, his view of the universe was limited to what he could see in the light-polluted London sky with a rather unimpressive university telescope. But that washed-out view of the…",
+   "source": "Live Science",
+   "published": "2026-12-21T12:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "space",
+   "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+   "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+   "summary": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic…",
+   "source": "Universe Today",
+   "published": "2026-12-22T00:33:48+00:00"
+  },
+  {
+   "t": "news",
+   "c": "space",
+   "title": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object",
+   "url": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+   "summary": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site of the first reported interstellar meteor, IM1 (CNEOS…",
+   "source": "Universe Today",
+   "published": "2026-12-21T22:31:53+00:00"
+  },
+  {
+   "t": "news",
+   "c": "space",
+   "title": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
+   "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
+   "summary": "We’re still getting new news out of Bennu. After the successful return of samples from the asteroid back in September 2023, we’ve reported on a steady stream of research related to those precious 121.6 grams of material. Much of that has…",
+   "source": "Universe Today",
+   "published": "2026-12-21T16:47:34+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "source": "CNBC",
+   "published": "2026-12-21T21:47:30+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "source": "CNBC",
+   "published": "2026-12-21T21:05:55+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "source": "CNBC",
+   "published": "2026-12-22T01:08:17+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "source": "BBC Business",
+   "published": "2026-12-22T00:41:08+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "source": "BBC Business",
+   "published": "2026-12-21T20:46:23+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "source": "BBC Business",
+   "published": "2026-12-21T22:46:57+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "source": "BBC Business",
+   "published": "2026-12-21T00:43:14+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "*The Race for Rare Earths*",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+   "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good)…",
+   "source": "Marginal Revolution",
+   "published": "2026-12-22T06:11:18+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Who Benefits from U.S. Permitting Reform?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
+   "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate…",
+   "source": "Marginal Revolution",
+   "published": "2026-12-21T19:50:48+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Monday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591",
+   "summary": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6. Update on Atlas. 7. An AI…",
+   "source": "Marginal Revolution",
+   "published": "2026-12-21T17:11:59+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "summary": "Federal Reserve issues FOMC statement",
+   "source": "Federal Reserve",
+   "published": "2026-12-09T19:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "money",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "source": "Federal Reserve",
+   "published": "2026-12-09T19:00:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "world",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "source": "BBC World",
+   "published": "2026-12-21T17:59:27+00:00"
+  },
+  {
+   "t": "news",
+   "c": "world",
+   "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+   "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+   "source": "BBC World",
+   "published": "2026-12-21T12:15:31+00:00"
+  },
+  {
+   "t": "news",
+   "c": "world",
+   "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+   "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+   "source": "BBC World",
+   "published": "2026-12-21T06:10:07+00:00"
+  },
+  {
+   "t": "news",
+   "c": "world",
+   "title": "China detains 60 people in diseased pork scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+   "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+   "source": "BBC World",
+   "published": "2026-12-21T05:06:46+00:00"
+  },
+  {
+   "t": "news",
+   "c": "weed",
+   "title": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
+   "url": "https://www.marijuanamoment.net/north-carolina-voters-should-be-able-to-decide-on-marijuana-legalization-at-the-ballot-top-senate-democrat-says/",
+   "summary": "“I support a constitutional amendment to send this to the people—ask them what they want with regards to cannabis specifically in the hemp industry.” By Clayton Henkel, NC Newsline Senate Democratic Leader Sydney Batch says when it comes…",
+   "source": "Marijuana Moment",
+   "published": "2026-12-21T21:22:49+00:00"
+  },
+  {
+   "t": "news",
+   "c": "weed",
+   "title": "Anti-Hemp Texas Lieutenant Governor Who Just Lost Reelection Declares ‘Victory’ On Federal THC Ban",
+   "url": "https://www.marijuanamoment.net/anti-hemp-texas-lieutenant-governor-who-just-lost-reelection-declares-victory-on-federal-thc-ban/",
+   "summary": "Texas’s Republican lieutenant governor—who lost his bid for reelection last month in a result that some observers have attributed in part to his crusade against hemp—is now declaring “victory” because a federal THC product ban has taken…",
+   "source": "Marijuana Moment",
+   "published": "2026-12-21T20:48:19+00:00"
+  },
+  {
+   "t": "news",
+   "c": "weed",
+   "title": "New Michigan House And Senate Leaders Are Open To Rolling Back Marijuana Tax Increase",
+   "url": "https://www.marijuanamoment.net/new-michigan-house-and-senate-leaders-are-open-to-rolling-back-marijuana-tax-increase/",
+   "summary": "Michigan’s incoming top legislative leaders say they’re open to changing a recently enacted marijuana tax increase next year, with the next House speaker saying lawmakers can cut the levy before 2028 and the new Senate leader calling the…",
+   "source": "Marijuana Moment",
+   "published": "2026-12-21T19:46:15+00:00"
+  },
+  {
+   "t": "news",
+   "c": "weed",
+   "title": "Texas bill would eliminate medical marijuana qualifying conditions, authorize flower sales",
+   "url": "https://mjbizdaily.com/news/texas-bill-would-eliminate-medical-marijuana-qualifying-conditions-authorize-flower-sales/619765/",
+   "summary": "Rep. Joe Moody's bill also would move oversight from the Department of Public Safety to the Texas Alcoholic Beverage Commission. Texas bill would eliminate medical marijuana qualifying conditions, authorize flower sales is a post from:…",
+   "source": "MJBizDaily",
+   "published": "2026-12-22T02:33:04+00:00"
+  },
+  {
+   "t": "news",
+   "c": "weed",
+   "title": "Mississippi cannabis operators are closing over DEA marijuana registration confusion",
+   "url": "https://mjbizdaily.com/news/mississippi-cannabis-operators-are-closing-over-dea-marijuana-registration-confusion/619771/",
+   "summary": "Unsure what the U.S. Drug Enforcement Administration registration process requires them to do, state law-compliant medical cannabis operators in Mississippi are voluntarily closing. Mississippi cannabis operators are closing over DEA…",
+   "source": "MJBizDaily",
+   "published": "2026-12-22T00:38:07+00:00"
+  },
+  {
+   "t": "news",
+   "c": "weed",
+   "title": "Cannabis operators want to use science to boost sales, but it’s tricky. Here’s why.",
+   "url": "https://mjbizdaily.com/news/cannabis-operators-want-to-use-science-to-boost-sales-but-its-tricky-heres-why/619769/",
+   "summary": "Limited cash to burn and strict federal rules on product claims continue to hinder what cannabis operators can tell customers about product effects. Cannabis operators want to use science to boost sales, but it’s tricky. Here’s why. is a…",
+   "source": "MJBizDaily",
+   "published": "2026-12-21T23:28:24+00:00"
+  },
+  {
+   "t": "news",
+   "c": "history",
+   "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
+   "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+   "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great emotional stress",
+   "source": "Smithsonian",
+   "published": "2026-12-03T12:45:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "history",
+   "title": "On the Road With a Relic of St. Francis of Assisi",
+   "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+   "summary": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at…",
+   "source": "Atlas Obscura",
+   "published": "2026-12-21T17:06:00-05:00"
+  },
+  {
+   "t": "news",
+   "c": "history",
+   "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+   "url": "https://www.atlasobscura.com/places/ky-co-beach",
+   "summary": "Wedged at the foot of towering granite mountains on the southeastern edge of the Phuong Mai peninsula, Ky Co Beach forms a secluded crescent cove where three sides of rugged stone wall off the shore from the surrounding terrain. This…",
+   "source": "Atlas Obscura",
+   "published": "2026-12-21T16:00:00-05:00"
+  },
+  {
+   "t": "news",
+   "c": "history",
+   "title": "Vértice in Madrid, Spain",
+   "url": "https://www.atlasobscura.com/places/vertice",
+   "summary": "Not every monument needs bronze muscles or a stone pedestal to make a statement. In Madrid's Salamanca district, a slender, six-meter-tall prism of light does the talking instead. Named Vértice , this striking luminous monument was…",
+   "source": "Atlas Obscura",
+   "published": "2026-12-21T14:00:00-05:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+   "source": "Ars Technica",
+   "published": "2026-12-22T03:49:39+00:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "source": "Ars Technica",
+   "published": "2026-12-21T22:11:56+00:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "source": "Ars Technica",
+   "published": "2026-12-21T21:44:38+00:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+   "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+   "source": "Ars Technica",
+   "published": "2026-12-21T21:31:05+00:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "Announcing YC Top Companies 2026",
+   "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+   "summary": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+   "source": "Y Combinator",
+   "published": "2026-12-16T17:29:00+00:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "2027 YC Application and Demo Day Dates",
+   "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
+   "summary": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
+   "source": "Y Combinator",
+   "published": "2026-12-08T16:36:36+00:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "A1152 Mouse Performance",
+   "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+   "summary": "Bring your 20-year-old wired Apple Mouse up to speed Discussion | Link",
+   "source": "Product Hunt",
+   "published": "2026-12-20T20:19:55-08:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "Add to Sheets for Chrome",
+   "url": "https://www.producthunt.com/products/add-to-sheets",
+   "summary": "Save to Google Sheets without switching tabs Discussion | Link",
+   "source": "Product Hunt",
+   "published": "2026-12-20T07:19:18-08:00"
+  },
+  {
+   "t": "news",
+   "c": "tech",
+   "title": "WhatsUp",
+   "url": "https://www.producthunt.com/products/whatsup",
+   "summary": "Find the AI agent making your Mac run hot Discussion | Link",
+   "source": "Product Hunt",
+   "published": "2026-12-20T12:03:32-08:00"
+  },
+  {
+   "t": "photo",
+   "c": "earth",
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2026-12-21T19:57:00+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "earth",
+   "title": "Space Station Festivities",
+   "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2026-12-18T17:10:00+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "earth",
+   "title": "Northern Coalsack Nebula",
+   "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2026-12-17T17:15:00+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "rocket",
+   "title": "Rocket Lab PREFIRE-1 Launch",
+   "url": "https://images.nasa.gov/details/KSC-20240525-PH-RKL01_0003",
+   "image": "https://images-assets.nasa.gov/image/KSC-20240525-PH-RKL01_0003/KSC-20240525-PH-RKL01_0003~medium.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2024-05-25T00:00:00Z"
+  },
+  {
+   "t": "photo",
+   "c": "rocket",
+   "title": "TROPICS Rocket Launch",
+   "url": "https://images.nasa.gov/details/KSC-20230530-PH-RKL02_0001",
+   "image": "https://images-assets.nasa.gov/image/KSC-20230530-PH-RKL02_0001/KSC-20230530-PH-RKL02_0001~medium.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2023-05-26T00:00:00Z"
+  },
+  {
+   "t": "photo",
+   "c": "earth",
+   "title": "Solar Array and window frame",
+   "url": "https://images.nasa.gov/details/iss037e024908",
+   "image": "https://images-assets.nasa.gov/image/iss037e024908/iss037e024908~medium.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2013-10-31T00:00:00Z"
+  },
+  {
+   "t": "photo",
+   "c": "earth",
+   "title": "Earth Observation",
+   "url": "https://images.nasa.gov/details/iss036e025746",
+   "image": "https://images-assets.nasa.gov/image/iss036e025746/iss036e025746~medium.jpg",
+   "credit": "NASA",
+   "source": "NASA",
+   "published": "2013-07-25T00:00:00Z"
+  },
+  {
+   "t": "photo",
+   "c": "food",
+   "title": "Tacos al Pastor and Champurrado from a Taco Truck in Los Angeles",
+   "url": "https://commons.wikimedia.org/wiki/File:Tacos_al_Pastor_and_Champurrado_from_a_Taco_Truck_in_Los_Angeles.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tacos_al_Pastor_and_Champurrado_from_a_Taco_Truck_in_Los_Angeles.jpg/1280px-Tacos_al_Pastor_and_Champurrado_from_a_Taco_Truck_in_Los_Angeles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Natecation · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "food",
+   "title": "Typische Tacos al pastor un Mexiko Stadt",
+   "url": "https://commons.wikimedia.org/wiki/File:Typische_Tacos_al_pastor_un_Mexiko_Stadt.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Typische_Tacos_al_pastor_un_Mexiko_Stadt.jpg/1280px-Typische_Tacos_al_pastor_un_Mexiko_Stadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Ischg · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "food",
+   "title": "Prawns Ramen Bowl",
+   "url": "https://commons.wikimedia.org/wiki/File:Prawns_Ramen_Bowl.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Prawns_Ramen_Bowl.jpg/1280px-Prawns_Ramen_Bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Ranjithraj · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "food",
+   "title": "A bowl of ramen in Osaka, Japan",
+   "url": "https://commons.wikimedia.org/wiki/File:A_bowl_of_ramen_in_Osaka,_Japan.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_bowl_of_ramen_in_Osaka%2C_Japan.jpg/1280px-A_bowl_of_ramen_in_Osaka%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Joli Rumi · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "food",
+   "title": "Grilled Cheese Cheeseburger Double - Wendy's 2025-11-21",
+   "url": "https://commons.wikimedia.org/wiki/File:Grilled_Cheese_Cheeseburger_Double_-_Wendy%27s_2025-11-21.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grilled_Cheese_Cheeseburger_Double_-_Wendy%27s_2025-11-21.jpg/1280px-Grilled_Cheese_Cheeseburger_Double_-_Wendy%27s_2025-11-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Andy Li · CC0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "food",
+   "title": "Cheeseburger closeup",
+   "url": "https://commons.wikimedia.org/wiki/File:Cheeseburger_closeup.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cheeseburger_closeup.jpg/1280px-Cheeseburger_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Amin · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "car",
+   "title": "2017 Ferrari Laferrari Aperta",
+   "url": "https://commons.wikimedia.org/wiki/File:2017_Ferrari_Laferrari_Aperta.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2017_Ferrari_Laferrari_Aperta.jpg/1280px-2017_Ferrari_Laferrari_Aperta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Calreyn88 · CC BY 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "car",
+   "title": "Geneva MotorShow 2013 - Ferrari LaFerrari front light",
+   "url": "https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Ferrari_LaFerrari_front_light.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Geneva_MotorShow_2013_-_Ferrari_LaFerrari_front_light.jpg/1280px-Geneva_MotorShow_2013_-_Ferrari_LaFerrari_front_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Clément Bucco-Lechat · CC BY-SA 3.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "car",
+   "title": "Bugatti Chiron at Plaza Athénée",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_at_Plaza_Ath%C3%A9n%C3%A9e.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bugatti_Chiron_at_Plaza_Ath%C3%A9n%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Mathious Ier · CC0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "car",
+   "title": "Bugatti Chiron With Lights",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_With_Lights.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bugatti_Chiron_With_Lights.jpg/1280px-Bugatti_Chiron_With_Lights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "MrWalkr · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "jet",
+   "title": "Kraków 2026 Lockheed Martin F-35 Lightning II (1)",
+   "url": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_(1).jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_%281%29.jpg/1280px-Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Januszk57 · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "jet",
+   "title": "56th Fighter Wing F-35 Lightning II",
+   "url": "https://commons.wikimedia.org/wiki/File:56th_Fighter_Wing_F-35_Lightning_II.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/56th_Fighter_Wing_F-35_Lightning_II.jpg/1280px-56th_Fighter_Wing_F-35_Lightning_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Airman 1st Class Mason Hargrove · Public domain · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "jet",
+   "title": "F-22 Raptor edit1 (cropped again)",
+   "url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped_again).jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/F-22_Raptor_edit1_%28cropped_again%29.jpg/1280px-F-22_Raptor_edit1_%28cropped_again%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "F-22_Raptor.JPG : Master Sgt. Andy… · Public domain · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "Wolf and Fox Hunt MET LC-10 73-3",
+   "url": "https://commons.wikimedia.org/wiki/File:Wolf_and_Fox_Hunt_MET_LC-10_73-3.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wolf_and_Fox_Hunt_MET_LC-10_73-3.jpg/1280px-Wolf_and_Fox_Hunt_MET_LC-10_73-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Peter Paul Rubens · CC0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "Ma Durga Lion (Kiddish)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ma_Durga_Lion_(Kiddish).jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ma_Durga_Lion_%28Kiddish%29.jpg/1280px-Ma_Durga_Lion_%28Kiddish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "HridoyKundu · CC0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "Bengal tiger in Sanjay Dubri Tiger Reserve",
+   "url": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_05.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_05.jpg/1280px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Tisha Mukherjee · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "animal",
+   "title": "Lion (Panthera leo) male 6y",
+   "url": "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lion_%28Panthera_leo%29_male_6y.jpg/1280px-Lion_%28Panthera_leo%29_male_6y.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "pinup",
+   "title": "Nose art \"Woman on the Moon\" on an A-4 (V-2) replica in Peenemünde",
+   "url": "https://commons.wikimedia.org/wiki/File:Nose_art_%22Woman_on_the_Moon%22_on_an_A-4_(V-2)_replica_in_Peenem%C3%BCnde.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nose_art_%22Woman_on_the_Moon%22_on_an_A-4_%28V-2%29_replica_in_Peenem%C3%BCnde.jpg/1280px-Nose_art_%22Woman_on_the_Moon%22_on_an_A-4_%28V-2%29_replica_in_Peenem%C3%BCnde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Siarhei Besarab · Public domain · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "pinup",
+   "title": "A view of the nose of an F-14 Tomcat aircraft with shark's teeth and eyes painted on it…",
+   "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_nose_of_an_F-14_Tomcat_aircraft_with_shark%27s_teeth_and_eyes_painted_on_it_to_symbolize_Carrier_Air_Wing_15_(CVW-15),_based_aboard_the_aircraft_carrier_USS_KITTY_HAWK_(CV-63).jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/A_view_of_the_nose_of_an_F-14_Tomcat_aircraft_with_shark%27s_teeth_and_eyes_painted_on_it_to_symbolize_Carrier_Air_Wing_15_%28CVW-15%29%2C_based_aboard_the_aircraft_carrier_USS_KITTY_HAWK_%28CV-63%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "TSGT Rob Marshall · Public domain · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  },
+  {
+   "t": "photo",
+   "c": "pinup",
+   "title": "'Lightbulb moment,' passion for aircraft gives opportunity to reenergize nose art…",
+   "url": "https://commons.wikimedia.org/wiki/File:%27Lightbulb_moment,%27_passion_for_aircraft_gives_opportunity_to_reenergize_nose_art_heritage_of_100th_BG_(6534792).jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%27Lightbulb_moment%2C%27_passion_for_aircraft_gives_opportunity_to_reenergize_nose_art_heritage_of_100th_BG_%286534792%29.jpg/1280px-%27Lightbulb_moment%2C%27_passion_for_aircraft_gives_opportunity_to_reenergize_nose_art_heritage_of_100th_BG_%286534792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "U.S. Air Force photo by Karen… · Public domain · Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "published": "2026-12-22T06:28:17.489502+00:00"
+  }
+ ]
+}

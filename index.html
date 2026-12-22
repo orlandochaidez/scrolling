@@ -96,6 +96,33 @@
     .anim,.words span,.pop{opacity:1!important;transform:none!important;animation:none!important}
     .hint,.card.live .spinner,.card.live .hearts span{animation:none!important}
   }
+  .news-src{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#a99f88;margin-bottom:18px}
+  .read-btn{display:inline-block;margin-top:30px;font-size:16px;font-weight:800;padding:14px 26px;
+    border-radius:99px;background:#191713;color:#f6f0df;text-decoration:none}
+  .read-btn:active{transform:scale(.96)}
+  .card.photo{padding:0;max-width:none}
+  .card.photo img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .card.photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,4,.72),rgba(10,8,4,0) 45%)}
+  .card.photo .cap{position:absolute;left:26px;right:96px;bottom:calc(34px + env(safe-area-inset-bottom));color:#fff;z-index:4}
+  .card.photo .cap .t{font-size:22px;font-weight:850;letter-spacing:-.02em;line-height:1.2;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+  .card.photo .cap .c{font-size:12px;font-weight:700;opacity:.85;margin-top:6px}
+  .card.photo .cap a{color:#fff}
+  .card.photo .rail button{background:rgba(20,16,8,.45);color:#fff;border-color:rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+  .card.photo .rail button.on{background:#f6f0df;color:#191713}
+  .dose{font-size:clamp(44px,14vw,72px);font-weight:950;letter-spacing:-.04em;line-height:1;margin-top:22px}
+  .done-btn{margin-top:32px;align-self:flex-start;font:inherit;font-size:16px;font-weight:800;
+    padding:14px 28px;border-radius:99px;border:none;background:#191713;color:#f6f0df;cursor:pointer}
+  .done-btn:active{transform:scale(.96)}
+  .done-btn.did{background:#c9bfa5;color:#5c5546}
+  #still{position:fixed;inset:0;z-index:40;background:rgba(246,240,223,.97);display:none;
+    flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px}
+  #still.show{display:flex}
+  #still h2{font-family:Georgia,serif;font-size:42px;font-weight:600;margin:0 0 14px}
+  #still p{font-size:17px;line-height:1.55;color:#5c5546;margin:0;max-width:340px}
+  #still .row{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap;justify-content:center}
+  #still button{font:inherit;font-size:16px;font-weight:850;padding:15px 30px;border-radius:99px;cursor:pointer}
+  #keepBtn{background:#191713;color:#f6f0df;border:none}
+  #stopBtn{background:transparent;color:#191713;border:1.5px solid #191713}
 </style>
 </head>
 <body>
@@ -103,9 +130,17 @@
 <div id="feed"></div>
 <div id="xp"></div>
 <div class="heart-pop" id="heartPop">♥</div>
+<div id="still">
+  <h2 id="stillTitle">still scrolling?</h2>
+  <p id="stillStats"></p>
+  <div class="row">
+    <button id="keepBtn">Keep scrolling</button>
+    <button id="stopBtn">I’m done for now</button>
+  </div>
+</div>
 <script>
 "use strict";
-/* Scrolling v1 — clean swipeable learning feed. No ads, no account, no tracking.
+/* Scrolling v2 — clean swipeable learning feed. No ads, no account, no tracking.
    Likes/saves/XP live only in this browser's localStorage. */
 const CARDS = [
 {c:"math",t:"steps",big:"99 × 99",steps:["= 99 × 100 − 99","= 9,900 − 99"],answer:"9,801",small:"Anything times 99 works like this. Times 100, minus itself."},
@@ -185,119 +220,224 @@ const CARDS = [
 {c:"quote",t:"quote",text:"“Whether you think you can or you think you can’t, you’re right.”",author:"Henry Ford"},
 ];
 
+const WORKOUTS = [
+["Push-ups","10 reps","Chest to a fist-height off the floor. Straight line, head to heels."],
+["Wall sit","45 seconds","Back flat on the wall, knees at 90°. Breathe. Shake is fine."],
+["Bodyweight squats","20 reps","Hips back, chest up, knees track over toes. Full depth you own."],
+["Glute bridges","15 reps","Squeeze hard at the top for 2 seconds. Back-friendly gold."],
+["Dead bug","8 each side","Low back glued to the floor. Opposite arm and leg, slow."],
+["Bird dog","8 each side","Reach long, hips level. Imagine balancing a cup on your back."],
+["Reverse lunges","8 each leg","Step back, torso tall. Easier on knees than forward lunges."],
+["Calf raises","25 reps","Full stretch at the bottom, pause at the top. Use a step if you have one."],
+["Plank","40 seconds","Ribs down, glutes tight. A straight, boring, perfect line."],
+["Side plank","25 sec each","Stack your feet or stagger them. Hips high."],
+["Incline push-ups","15 reps","Hands on a counter or couch. Same perfect line, friendlier angle."],
+["Chair dips","12 reps","Hands on a chair edge, elbows back. Shoulders down away from ears."],
+["Standing knee raises","30 seconds","Tall posture, drive knees up. March like you mean it."],
+["Shadow boxing","60 seconds","Light on your feet. Jab, cross, move. Nobody's watching."],
+["Neck nods + turns","10 each","Slow and gentle. Yes, no, ear to shoulder. Desk-neck medicine."],
+["Thoracic openers","8 each side","Side-lying, open the top arm like a book. Breathe into it."],
+["90/90 hip switches","10 total","Sit, knees bent both ways, windshield-wiper side to side."],
+["Single-leg balance","30 sec each","Eyes open, then try eyes closed for the last 10. Ankle strength."],
+["Wall angels","12 reps","Back and arms on the wall, slide up slow. Posture reset."],
+["Hollow hold","20 seconds","Low back pressed down, arms and legs hovering. Shake city."],
+["Mountain climbers","30 seconds","Hips level, knees drive in. Fast feet, quiet upper body."],
+["Burpees, no jump","8 reps","Down, plank, stand. Skip the jump, keep the engine."],
+["Squat to calf raise","15 reps","Squat deep, stand tall onto toes. Two moves, one flow."],
+["Pike push-ups","8 reps","Hips high, head toward floor between hands. Shoulder builder."],
+["Diamond push-ups","8 reps","Hands together under chest. Triceps will file a complaint."],
+["Slow push-ups","5 reps","4 seconds down, 4 seconds up. Five will feel like twenty."],
+["Isometric squat hold","40 seconds","Sit into the bottom of your squat and just… stay. Breathe."],
+["Good mornings, hands behind head","12 reps","Hinge at hips, flat back, soft knees. Hamstrings wake up."],
+["Standing side bends","10 each","Reach overhead and lean. Wake up the obliques."],
+["Arm circles + punches","45 seconds","Big circles, then punch the air. Shoulders warm and loose."],
+["Jumping jacks","40 seconds","Old school, still works. Land soft."],
+["High knees","30 seconds","Drive them up, pump the arms. Heart rate says hello."],
+["Bear crawl hold","30 seconds","Knees hover an inch off floor, back flat. Core on fire, back safe."],
+["Crab reach","6 each side","From crab position, reach one arm over. Hips up, chest open."],
+["Lunge hold","30 sec each","Split stance, sink in, torso tall. Legs will negotiate."],
+["Toe touches + reach up","15 reps","Fold down, then reach tall. Spine waves, blood flows."],
+];
+
 const feed = document.getElementById("feed");
 const xpEl = document.getElementById("xp");
 const prog = document.getElementById("progress");
 const heartPop = document.getElementById("heartPop");
+const stillEl = document.getElementById("still");
 
-let S = {likes:[],saves:[],seen:[],xp:0,weights:{}};
+let S = {likes:[],saves:[],seen:[],xp:0,weights:{},savedItems:{}};
 try { const raw = localStorage.getItem("scrolls-v1"); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e){}
+if (!S.savedItems) S.savedItems = {};
 function save(){ try { localStorage.setItem("scrolls-v1", JSON.stringify(S)); } catch(e){} }
-function xpText(){ xpEl.textContent = "LVL " + (Math.floor(S.xp/200)+1) + " · " + S.xp + " XP"; }
 
-function esc(s){ return String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])); }
+let sessionCards = 0, activeSec = 0, nextCheck = 300, stillDue = false;
+setInterval(()=>{ if (!document.hidden){ activeSec++; if (activeSec >= nextCheck) stillDue = true; } }, 1000);
+function fmtTime(s){ const m = Math.floor(s/60); return m < 1 ? s + " seconds" : m + (m===1 ? " minute" : " minutes"); }
+function xpText(){ xpEl.textContent = "LVL " + (Math.floor(S.xp/200)+1) + " · " + S.xp + " XP · " + sessionCards + " cards"; }
 
-function weightedOrder(pool){
-  const items = pool.map(id => ({id, key: Math.pow(Math.random(), 1/(1+(S.weights[CARDS[id].c]||0)))}));
-  items.sort((a,b)=>b.key-a.key);
-  const out = [];
-  const rest = items.map(x=>x.id);
+function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])); }
+function hash(s){ let h=0; for (let i=0;i<s.length;i++) h = ((h<<5)-h+s.charCodeAt(i))|0; return "n"+Math.abs(h); }
+function shuffle(a){ a=[...a]; for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+const baseItems = CARDS.map((c,i)=>Object.assign({}, c, {id:"b"+i}));
+let newsItems = [];
+const allItems = {};
+baseItems.forEach(it=>allItems[it.id]=it);
+
+function weightedShuffle(items){
+  return items.map(it=>({it, key: Math.pow(Math.random(), 1/(1+(S.weights[it.c]||0)))}))
+    .sort((a,b)=>b.key-a.key).map(x=>x.it);
+}
+function noAdjacent(items){
+  const out=[], rest=[...items];
   while(rest.length){
-    let idx = rest.findIndex(id => !out.length || CARDS[id].c !== CARDS[out[out.length-1]].c);
+    let idx = rest.findIndex(it => !out.length || it.c !== out[out.length-1].c);
     if (idx < 0) idx = 0;
     out.push(rest.splice(idx,1)[0]);
   }
   return out;
 }
+function pickSpecials(){
+  const byCat = {};
+  newsItems.forEach(it=>{ (byCat[it.c] = byCat[it.c]||[]).push(it); });
+  Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
+  const quota = {hn:5, ai:3, science:3, money:3, world:2, weed:2, history:2, space:2, tech:2,
+                 food:3, car:2, rocket:2, jet:1, animal:2, earth:2, pinup:2};
+  const picked = [];
+  Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
+  const workouts = shuffle(WORKOUTS).slice(0,4).map(w=>({
+    id:"w"+hash(w[0]), c:"workout", t:"workout", big:w[0], dose:w[1], small:w[2]}));
+  workouts.forEach(w=>allItems[w.id]=w);
+  return noAdjacent(shuffle([...picked, ...workouts]));
+}
+function waterItem(n){
+  return {id:"water"+n+"-"+Date.now(), c:"water", t:"water",
+    big:"Drink some water.", small:"Seriously. A few big gulps, then keep scrolling."};
+}
+function makeDeck(){
+  const base = noAdjacent(weightedShuffle(baseItems));
+  const specials = pickSpecials();
+  const deck = []; let si = 0;
+  base.forEach((it,i)=>{
+    deck.push(it);
+    if ((i+1) % 4 === 0 && si < specials.length) deck.push(specials[si++]);
+    if ((i+1) % 25 === 0) deck.push(waterItem(i));
+  });
+  while (si < specials.length) deck.push(specials[si++]);
+  return deck;
+}
 
-function railHTML(id){
-  const liked = S.likes.includes(id) ? " on" : "";
-  const saved = S.saves.includes(id) ? " on" : "";
+function railHTML(it){
+  const liked = S.likes.includes(it.id) ? " on" : "";
+  const saved = S.saves.includes(it.id) ? " on" : "";
   return `<div class="rail">
-    <button class="like${liked}" data-id="${id}" aria-label="Like">♥</button>
-    <button class="save${saved}" data-id="${id}" aria-label="Save">★</button>
+    <button class="like${liked}" data-id="${it.id}" aria-label="Like">♥</button>
+    <button class="save${saved}" data-id="${it.id}" aria-label="Save">★</button>
   </div>`;
 }
-
-function cardHTML(id, pos){
-  const c = CARDS[id];
+function timeAgo(iso){
+  if (!iso) return "";
+  const mins = Math.max(1, Math.round((Date.now()-new Date(iso).getTime())/60000));
+  if (mins < 60) return mins + "m ago";
+  const hrs = Math.round(mins/60);
+  if (hrs < 24) return hrs + "h ago";
+  return Math.round(hrs/24) + "d ago";
+}
+function cardHTML(it, pos){
   let inner = "";
-  if (c.t === "quote"){
-    const words = c.text.split(" ").map((w,i)=>`<span style="animation-delay:${(0.15+i*0.22).toFixed(2)}s">${esc(w)}</span>`).join(" ");
-    inner = `<div class="serif words">${words}</div><div class="author anim d3">${esc(c.author)}</div>`;
-  } else if (c.t === "steps"){
-    inner = `<div class="big anim">${esc(c.big)}</div>` +
-      c.steps.map((s,i)=>`<div class="step anim d${i+1}">${esc(s)}</div>`).join("") +
-      `<div class="huge pop d${c.steps.length+1}" style="margin-top:26px">${esc(c.answer)}</div>` +
-      `<div class="small anim d4">${esc(c.small)}</div>`;
-  } else if (c.t === "hearts"){
-    inner = `<div class="big anim">${esc(c.big)}</div><div class="hearts"><span>♥</span><span>♥</span><span>♥</span></div>` +
-      `<div class="big anim d1">${esc(c.big2)}</div><div class="small anim d2">${esc(c.small)}</div>`;
-  } else if (c.t === "orbit"){
+  if (it.t === "photo"){
+    return `<section class="card photo" data-id="${it.id}">
+      <img class="bg" src="${esc(it.image)}" alt="" loading="lazy">
+      <div class="shade"></div>
+      <div class="cap"><div class="t">${esc(it.title)}</div>
+      <div class="c">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.credit||it.source||"source")} ↗</a>` : esc(it.credit||"")}</div></div>
+      ${railHTML(it)}</section>`;
+  }
+  if (it.t === "news"){
+    inner = `<div class="news-src anim">${esc(it.source)}${it.published ? " · " + timeAgo(it.published) : ""}</div>
+      <div class="big anim d1">${esc(it.title)}</div>
+      ${it.summary ? `<div class="small anim d2">${esc(it.summary)}</div>` : ""}
+      <div class="anim d3"><a class="read-btn" href="${esc(it.url)}" target="_blank" rel="noopener">Read it ↗</a></div>`;
+  } else if (it.t === "workout"){
+    inner = `<div class="big anim">${esc(it.big)}</div>
+      <div class="dose pop d1">${esc(it.dose)}</div>
+      <div class="small anim d2">${esc(it.small)}</div>
+      <button class="done-btn anim d3" data-xp="20">Done it · +20 XP</button>`;
+  } else if (it.t === "water"){
+    inner = `<div class="huge anim">💧</div>
+      <div class="big anim d1" style="margin-top:20px">${esc(it.big)}</div>
+      <div class="small anim d2">${esc(it.small)}</div>
+      <button class="done-btn anim d3" data-xp="5">Drank it · +5 XP</button>`;
+  } else if (it.t === "quote"){
+    const words = it.text.split(" ").map((w,i)=>`<span style="animation-delay:${(0.15+i*0.22).toFixed(2)}s">${esc(w)}</span>`).join(" ");
+    inner = `<div class="serif words">${words}</div><div class="author anim d3">${esc(it.author)}</div>`;
+  } else if (it.t === "steps"){
+    inner = `<div class="big anim">${esc(it.big)}</div>` +
+      it.steps.map((s,i)=>`<div class="step anim d${i+1}">${esc(s)}</div>`).join("") +
+      `<div class="huge pop d${it.steps.length+1}" style="margin-top:26px">${esc(it.answer)}</div>` +
+      `<div class="small anim d4">${esc(it.small)}</div>`;
+  } else if (it.t === "hearts"){
+    inner = `<div class="big anim">${esc(it.big)}</div><div class="hearts"><span>♥</span><span>♥</span><span>♥</span></div>` +
+      `<div class="big anim d1">${esc(it.big2)}</div><div class="small anim d2">${esc(it.small)}</div>`;
+  } else if (it.t === "orbit"){
     inner = `<div class="orbit"><div class="ring"></div><div class="earth"></div><div class="spinner"><div class="moon"></div></div></div>` +
-      `<div class="big anim" style="text-align:center">${esc(c.big)}</div>` +
-      `<div class="small anim d1" style="text-align:center">${esc(c.small)}</div>`;
-  } else if (c.t === "bignum"){
-    inner = `<div class="huge anim"><span class="count" data-num="${c.num}">0</span>${esc(c.suffix)}</div>` +
-      `<div class="big anim d1" style="margin-top:14px">${esc(c.big)}</div>` +
-      `<div class="small anim d2">${esc(c.small)}</div>`;
-  } else if (c.t === "bars"){
-    inner = `<div class="big anim">${esc(c.big)}</div><div class="bars">` +
-      c.bars.map((b,i)=>`<div class="bar${i===c.alt?" alt":""}" data-h="${b.h}"></div>`).join("") +
-      `</div><div class="bar-labels">` + c.bars.map(b=>`<span>${esc(b.label)}</span>`).join("") +
-      `</div><div class="small anim d2">${esc(c.small)}</div>`;
-  } else if (c.t === "quiz"){
-    inner = `<div class="big anim">${esc(c.big)}</div><div class="choices anim d1">` +
-      c.choices.map((ch,i)=>`<button class="choice" data-i="${i}" data-right="${c.right}">${esc(ch)}</button>`).join("") +
-      `</div><div class="small hidden-answer">${esc(c.small)}</div>`;
-  } else if (c.t === "reveal"){
-    inner = `<div class="big anim">${esc(c.big)}</div>` +
-      `<button class="reveal-btn anim d1">${esc(c.btn)}</button>` +
-      `<div class="hidden-answer"><div class="big pop" style="margin-top:28px">${esc(c.answer)}</div>` +
-      `<div class="small">${esc(c.small)}</div></div>`;
+      `<div class="big anim" style="text-align:center">${esc(it.big)}</div>` +
+      `<div class="small anim d1" style="text-align:center">${esc(it.small)}</div>`;
+  } else if (it.t === "bignum"){
+    inner = `<div class="huge anim"><span class="count" data-num="${it.num}">0</span>${esc(it.suffix)}</div>` +
+      `<div class="big anim d1" style="margin-top:14px">${esc(it.big)}</div>` +
+      `<div class="small anim d2">${esc(it.small)}</div>`;
+  } else if (it.t === "bars"){
+    inner = `<div class="big anim">${esc(it.big)}</div><div class="bars">` +
+      it.bars.map((b,i)=>`<div class="bar${i===it.alt?" alt":""}" data-h="${b.h}"></div>`).join("") +
+      `</div><div class="bar-labels">` + it.bars.map(b=>`<span>${esc(b.label)}</span>`).join("") +
+      `</div><div class="small anim d2">${esc(it.small)}</div>`;
+  } else if (it.t === "quiz"){
+    inner = `<div class="big anim">${esc(it.big)}</div><div class="choices anim d1">` +
+      it.choices.map((ch,i)=>`<button class="choice" data-i="${i}" data-right="${it.right}">${esc(ch)}</button>`).join("") +
+      `</div><div class="small hidden-answer">${esc(it.small)}</div>`;
+  } else if (it.t === "reveal"){
+    inner = `<div class="big anim">${esc(it.big)}</div>` +
+      `<button class="reveal-btn anim d1">${esc(it.btn)}</button>` +
+      `<div class="hidden-answer"><div class="big pop" style="margin-top:28px">${esc(it.answer)}</div>` +
+      `<div class="small">${esc(it.small)}</div></div>`;
   } else {
-    inner = `<div class="big anim">${esc(c.big)}</div><div class="small anim d1">${esc(c.small)}</div>`;
+    inner = `<div class="big anim">${esc(it.big)}</div><div class="small anim d1">${esc(it.small)}</div>` +
+      (it.url ? `<div class="anim d2"><a class="read-btn" href="${esc(it.url)}" target="_blank" rel="noopener">More ↗</a></div>` : "");
   }
   const hint = pos === 0 ? `<div class="hint">swipe up ↑</div>` : "";
-  return `<section class="card" data-id="${id}">${inner}${railHTML(id)}${hint}</section>`;
+  return `<section class="card" data-id="${it.id}">${inner}${railHTML(it)}${hint}</section>`;
 }
-
 function checkpointHTML(n){
   return `<section class="card center" data-checkpoint="1">
     <div class="huge anim">${n}</div>
     <div class="big anim d1" style="margin-top:12px">cards in.</div>
-    <div class="small anim d2">Brain getting full, or keep going? Your call — swipe when ready.</div>
+    <div class="small anim d2">${fmtTime(activeSec)} of scrolling so far. Brain getting full, or keep going? Swipe when ready.</div>
   </section>`;
 }
-
 function endHTML(){
   return `<section class="card center gold" data-end="1">
     <div class="big anim">That’s the deck.</div>
     <div class="small anim d1">${S.xp} XP · ${S.likes.length} liked · ${S.saves.length} saved<br>
-    Shuffle again and your likes tilt what shows up first.</div>
+    ${fmtTime(activeSec)} this session. Shuffle again — fresh news, fresh pics, and your likes tilt what shows up first.</div>
     <button class="big-btn anim d2" id="againBtn">Shuffle again</button>
     ${S.saves.length ? `<button class="big-btn anim d3" id="savedBtn" style="background:transparent;color:#191713;border:1.5px solid #191713">Review saved (${S.saves.length})</button>` : ""}
   </section>`;
 }
-
 let totalCards = 0;
-function build(pool){
-  const order = weightedOrder(pool);
+function build(deck){
   let html = "";
-  order.forEach((id,i)=>{
-    html += cardHTML(id, i);
-    if ((i+1) % 20 === 0 && i+1 < order.length) html += checkpointHTML(i+1);
+  deck.forEach((it,i)=>{
+    html += cardHTML(it, i);
+    if ((i+1) % 20 === 0 && i+1 < deck.length) html += checkpointHTML(i+1);
   });
   html += endHTML();
   feed.innerHTML = html;
-  totalCards = order.length;
+  totalCards = deck.length;
   feed.scrollTop = 0;
-  wire();
-  observe();
-  xpText();
+  wire(); observe(); xpText();
   prog.style.width = "0%";
 }
-
 function countUp(el){
   const target = +el.dataset.num, t0 = performance.now(), dur = 1400;
   function tick(t){
@@ -307,8 +447,21 @@ function countUp(el){
   }
   requestAnimationFrame(tick);
 }
-
-let observer = null;
+function showStill(){
+  stillDue = false; nextCheck = activeSec + 300;
+  document.getElementById("stillStats").textContent =
+    fmtTime(activeSec) + " · " + sessionCards + " cards · " + S.xp + " XP";
+  stillEl.classList.add("show");
+}
+document.getElementById("keepBtn").addEventListener("click", ()=> stillEl.classList.remove("show"));
+document.getElementById("stopBtn").addEventListener("click", ()=>{
+  document.getElementById("stillTitle").textContent = "Good stopping point.";
+  document.getElementById("stillStats").textContent =
+    fmtTime(activeSec) + " · " + sessionCards + " cards · " + S.xp + " XP. The feed will be here when you’re back.";
+  document.getElementById("stopBtn").style.display = "none";
+  document.getElementById("keepBtn").textContent = "Actually, keep scrolling";
+});
+let observer = null, lastCardEl = null;
 function observe(){
   if (observer) observer.disconnect();
   observer = new IntersectionObserver(entries=>{
@@ -320,39 +473,53 @@ function observe(){
       card.querySelectorAll(".bar").forEach((b,i)=> setTimeout(()=> b.style.height = b.dataset.h+"%", 350+i*250));
       const idx = [...feed.children].indexOf(card);
       prog.style.width = (totalCards ? Math.min(100,(idx+1)/(totalCards+1)*100) : 0) + "%";
-      const id = card.dataset.id;
-      if (id !== undefined && !S.seen.includes(+id)){
-        S.seen.push(+id); S.xp += 10; save(); xpText();
+      if (card !== lastCardEl){
+        lastCardEl = card; sessionCards++; xpText();
+        if (stillDue && !card.dataset.end) setTimeout(showStill, 700);
       }
+      const id = card.dataset.id;
+      if (id && !S.seen.includes(id)){
+        S.seen.push(id);
+        const it = allItems[id];
+        S.xp += (it && it.t === "photo") ? 5 : 10;
+        save(); xpText();
+      }
+      /* preload next photo */
+      const next = card.nextElementSibling;
+      if (next){ const img = next.querySelector("img.bg"); if (img && img.loading === "lazy") img.loading = "eager"; }
     });
   }, {root:feed, threshold:0.6});
   [...feed.children].forEach(c=>observer.observe(c));
 }
 
-function toggleLike(id, btn){
-  const cat = CARDS[id].c;
-  if (S.likes.includes(id)){
-    S.likes = S.likes.filter(x=>x!==id);
-    S.weights[cat] = Math.max(0,(S.weights[cat]||0)-1);
+function toggleLike(it, btn){
+  if (S.likes.includes(it.id)){
+    S.likes = S.likes.filter(x=>x!==it.id);
+    S.weights[it.c] = Math.max(0,(S.weights[it.c]||0)-1);
     if (btn) btn.classList.remove("on");
   } else {
-    S.likes.push(id);
-    S.weights[cat] = (S.weights[cat]||0)+1;
+    S.likes.push(it.id);
+    S.weights[it.c] = (S.weights[it.c]||0)+1;
     if (btn) btn.classList.add("on");
   }
   save();
 }
-
 function wire(){
   feed.querySelectorAll(".like").forEach(b=> b.addEventListener("click", e=>{
-    e.stopPropagation(); toggleLike(+b.dataset.id, b);
+    e.stopPropagation();
+    const it = allItems[b.dataset.id]; if (it) toggleLike(it, b);
   }));
   feed.querySelectorAll(".save").forEach(b=> b.addEventListener("click", e=>{
     e.stopPropagation();
-    const id = +b.dataset.id;
-    if (S.saves.includes(id)){ S.saves = S.saves.filter(x=>x!==id); b.classList.remove("on"); }
-    else { S.saves.push(id); b.classList.add("on"); }
+    const id = b.dataset.id, it = allItems[id];
+    if (S.saves.includes(id)){ S.saves = S.saves.filter(x=>x!==id); delete S.savedItems[id]; b.classList.remove("on"); }
+    else { S.saves.push(id); if (it) S.savedItems[id] = it; b.classList.add("on"); }
     save();
+  }));
+  feed.querySelectorAll(".done-btn").forEach(b=> b.addEventListener("click", ()=>{
+    if (b.classList.contains("did")) return;
+    b.classList.add("did"); b.textContent = "Done ✓";
+    S.xp += (+b.dataset.xp || 10); save(); xpText();
   }));
   feed.querySelectorAll(".choice").forEach(b=> b.addEventListener("click", ()=>{
     const card = b.closest(".card");
@@ -364,7 +531,7 @@ function wire(){
       else if (ch === b) ch.classList.add("wrong");
     });
     const ans = card.querySelector(".hidden-answer");
-    ans.style.display = "block"; ans.classList.add("anim","live");
+    ans.style.display = "block";
     if (+b.dataset.i === right){ S.xp += 15; save(); xpText(); }
   }));
   feed.querySelectorAll(".reveal-btn").forEach(b=> b.addEventListener("click", ()=>{
@@ -375,35 +542,50 @@ function wire(){
     if (pop){ pop.style.animation = "none"; void pop.offsetWidth; pop.style.animation = ""; }
   }));
   const again = document.getElementById("againBtn");
-  if (again) again.addEventListener("click", ()=> build(CARDS.map((_,i)=>i)));
+  if (again) again.addEventListener("click", ()=> build(makeDeck()));
   const savedBtn = document.getElementById("savedBtn");
-  if (savedBtn) savedBtn.addEventListener("click", ()=> build([...S.saves]));
+  if (savedBtn) savedBtn.addEventListener("click", ()=>{
+    const items = S.saves.map(id=>allItems[id] || S.savedItems[id]).filter(Boolean);
+    items.forEach(it=>allItems[it.id]=it);
+    if (items.length) build(shuffle(items));
+  });
 }
-
-/* double-tap to like */
 let lastTap = 0;
 feed.addEventListener("click", e=>{
-  if (e.target.closest("button")) return;
+  if (e.target.closest("button") || e.target.closest("a")) return;
   const now = Date.now();
   if (now - lastTap < 320){
     const card = e.target.closest(".card");
-    if (card && card.dataset.id !== undefined){
-      const id = +card.dataset.id;
-      if (!S.likes.includes(id)) toggleLike(id, card.querySelector(".like"));
+    if (card && card.dataset.id){
+      const it = allItems[card.dataset.id];
+      if (it && !S.likes.includes(it.id)) toggleLike(it, card.querySelector(".like"));
       heartPop.classList.remove("go"); void heartPop.offsetWidth; heartPop.classList.add("go");
     }
     lastTap = 0;
   } else lastTap = now;
 });
-
-/* keyboard: arrows / space */
 document.addEventListener("keydown", e=>{
   const h = feed.clientHeight;
   if (e.key === "ArrowDown" || e.key === " "){ e.preventDefault(); feed.scrollBy({top:h,behavior:"smooth"}); }
   if (e.key === "ArrowUp"){ e.preventDefault(); feed.scrollBy({top:-h,behavior:"smooth"}); }
 });
+async function loadNews(){
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(()=>ctrl.abort(), 3500);
+    const res = await fetch("news.json?v=" + Date.now(), {signal:ctrl.signal, cache:"no-store"});
+    clearTimeout(timer);
+    if (!res.ok) return;
+    const data = await res.json();
+    newsItems = (data.items||[]).map(raw=>{
+      const it = Object.assign({}, raw, {id: hash(raw.url || raw.title || Math.random()+"")});
+      allItems[it.id] = it;
+      return it;
+    });
+  } catch(e){ /* offline or local file — base deck still works */ }
+}
+loadNews().then(()=> build(makeDeck()));
 
-build(CARDS.map((_,i)=>i));
 </script>
 </body>
 </html>
