@@ -1,0 +1,39 @@
+name: Update feed
+
+# Twice a day, Sun-Fri (UTC): 15:00 and 23:00 UTC
+# = 7am/3pm PST, 8am/4pm PDT. Nothing runs on Saturday.
+on:
+  schedule:
+    - cron: "0 15,23 * * 0-5"
+  workflow_dispatch:
+  push:
+    paths:
+      - "fetch_news.py"
+      - ".github/workflows/update-feed.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch fresh news + photos
+        run: python3 fetch_news.py
+      - name: Commit news.json if it changed
+        run: |
+          if git diff --quiet news.json; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "scrolling-feed-bot"
+          git config user.email "actions@github.com"
+          git add news.json
+          git commit -m "Feed update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
