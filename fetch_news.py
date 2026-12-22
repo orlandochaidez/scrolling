@@ -201,8 +201,10 @@ PHOTO_QUERIES = {
     "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari"], 4),
     "jet": (["F-22 Raptor", "F-35 Lightning"], 3),
     "animal": (["lion", "tiger", "elephant", "wolf"], 4),
-    # Curated vintage-art queries only — classic poster style, nothing explicit.
-    "pinup": (["Gil Elvgren", "nose art", "vintage pin-up"], 3),
+    # Ladies: vintage posters + real-life beach/bikini photos. Curated queries
+    # only, tasteful, adult, free-licensed — nothing explicit.
+    "pinup": (["Gil Elvgren", "nose art", "bikini beach", "swimsuit model",
+               "bikini"], 6),
 }
 PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                "diagram", "map of", "logo", "screenshot", "line drawing",
@@ -210,7 +212,10 @@ PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish
                "illustration", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari"]
 # pin-up posters ARE illustrations/paintings — exempt that slot from art blocks
 PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
-                     "nsdap", "badge", "catalog", "metal", "coin", "stamp"]
+                     "nsdap", "badge", "catalog", "metal", "coin", "stamp",
+                     "child", "children", "teen", "minor", "young girl",
+                     "little girl", "schoolgirl", "baby", "toddler",
+                     "portrait of old", "painting", "museum"]
 
 
 def _commons_search(query, rng, limit=24):
@@ -275,7 +280,7 @@ def _commons_photos(cat, queries, cap, now, rng):
                 "_portrait": 1 if h > w else 0,
             })
     rng.shuffle(pool)
-    pool.sort(key=lambda x: -(x["_portrait"] + (2 * x.get("_pd", 0) if cat == "pinup" else 0)))
+    pool.sort(key=lambda x: -(x["_portrait"] + (2 * x.get("_pd", 0) if cat == "pinup" and x.get("_q", 9) < 2 else 0)))
     # round-robin across queries so one query can't fill the whole slot
     picked, per_q = [], {}
     for it in pool:

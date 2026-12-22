@@ -114,6 +114,13 @@
     padding:14px 28px;border-radius:99px;border:none;background:#191713;color:#f6f0df;cursor:pointer}
   .done-btn:active{transform:scale(.96)}
   .done-btn.did{background:#c9bfa5;color:#5c5546}
+  .xp-pop{position:fixed;left:18px;bottom:calc(42px + env(safe-area-inset-bottom));z-index:35;
+    font-size:20px;font-weight:950;color:#2e7d4f;opacity:0;pointer-events:none;
+    text-shadow:0 1px 8px rgba(246,240,223,.9)}
+  .xp-pop.go{animation:xppop 1.1s ease forwards}
+  @keyframes xppop{0%{opacity:0;transform:translateY(8px) scale(.8)}
+    25%{opacity:1;transform:translateY(0) scale(1.15)}
+    100%{opacity:0;transform:translateY(-34px) scale(1)}}
   #still{position:fixed;inset:0;z-index:40;background:rgba(246,240,223,.97);display:none;
     flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px}
   #still.show{display:flex}
@@ -295,6 +302,11 @@ function save(){ try { localStorage.setItem("scrolls-v1", JSON.stringify(S)); } 
 let sessionCards = 0, activeSec = 0, nextCheck = 300, stillDue = false;
 setInterval(()=>{ if (!document.hidden){ activeSec++; if (activeSec >= nextCheck) stillDue = true; } }, 1000);
 function fmtTime(s){ const m = Math.floor(s/60); return m < 1 ? s + " seconds" : m + (m===1 ? " minute" : " minutes"); }
+function gainXP(n){
+  S.xp += n; save(); xpText();
+  const pop = document.getElementById("xpPop");
+  if (pop){ pop.textContent = "+" + n + " XP"; pop.classList.remove("go"); void pop.offsetWidth; pop.classList.add("go"); }
+}
 function xpText(){ xpEl.textContent = "LVL " + (Math.floor(S.xp/200)+1) + " · " + S.xp + " XP · " + sessionCards + " cards"; }
 
 function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])); }
@@ -324,7 +336,7 @@ function pickSpecials(){
   newsItems.forEach(it=>{ (byCat[it.c] = byCat[it.c]||[]).push(it); });
   Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
   const quota = {hn:5, ai:3, science:3, money:3, world:2, weed:2, history:2, space:2, tech:2,
-                 food:3, car:2, rocket:2, jet:1, animal:2, earth:2, pinup:2};
+                 food:3, car:2, rocket:2, jet:1, animal:2, earth:2, pinup:4};
   const picked = [];
   Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
   const workouts = shuffle(WORKOUTS).slice(0,4).map(w=>({
@@ -434,13 +446,13 @@ function checkpointHTML(n){
   return `<section class="card center" data-checkpoint="1">
     <div class="huge anim">${n}</div>
     <div class="big anim d1" style="margin-top:12px">cards in.</div>
-    <div class="small anim d2">${fmtTime(activeSec)} of scrolling so far. Brain getting full, or keep going? Swipe when ready.</div>
+    <div class="small anim d2 cp-stats">${fmtTime(activeSec)} of scrolling so far. Brain getting full, or keep going? Swipe when ready.</div>
   </section>`;
 }
 function endHTML(){
   return `<section class="card center gold" data-end="1">
     <div class="big anim">That’s the deck.</div>
-    <div class="small anim d1">${S.xp} XP · ${S.likes.length} liked · ${S.saves.length} saved<br>
+    <div class="small anim d1 end-stats">${S.xp} XP · ${S.likes.length} liked · ${S.saves.length} saved<br>
     ${fmtTime(activeSec)} this session. Shuffle again — fresh news, fresh pics, and your likes tilt what shows up first.</div>
     <button class="big-btn anim d2" id="againBtn">Shuffle again</button>
     ${S.saves.length ? `<button class="big-btn anim d3" id="savedBtn" style="background:transparent;color:#191713;border:1.5px solid #191713">Review saved (${S.saves.length})</button>` : ""}
@@ -493,6 +505,12 @@ function observe(){
       card.classList.add("live");
       card.querySelectorAll(".count").forEach(countUp);
       card.querySelectorAll(".bar").forEach((b,i)=> setTimeout(()=> b.style.height = b.dataset.h+"%", 350+i*250));
+      /* checkpoint/end stats are live, not build-time snapshots */
+      const cp = card.querySelector(".cp-stats");
+      if (cp) cp.textContent = fmtTime(activeSec) + " of scrolling so far. Brain getting full, or keep going? Swipe when ready.";
+      const es = card.querySelector(".end-stats");
+      if (es) es.innerHTML = S.xp + " XP · " + S.likes.length + " liked · " + S.saves.length + " saved<br>" +
+        fmtTime(activeSec) + " this session. Shuffle again — fresh news, fresh pics, and your likes tilt what shows up first.";
       const idx = [...feed.children].indexOf(card);
       prog.style.width = (totalCards ? Math.min(100,(idx+1)/(totalCards+1)*100) : 0) + "%";
       if (card !== lastCardEl){
@@ -538,10 +556,12 @@ function wire(){
     else { S.saves.push(id); if (it) S.savedItems[id] = it; b.classList.add("on"); }
     save();
   }));
-  feed.querySelectorAll(".done-btn").forEach(b=> b.addEventListener("click", ()=>{
+  feed.querySelectorAll(".done-btn").forEach(b=> b.addEventListener("click", e=>{
+    e.stopPropagation();
     if (b.classList.contains("did")) return;
-    b.classList.add("did"); b.textContent = "Done ✓";
-    S.xp += (+b.dataset.xp || 10); save(); xpText();
+    const n = +b.dataset.xp || 10;
+    b.classList.add("did"); b.textContent = "Done ✓ +" + n + " XP";
+    gainXP(n);
   }));
   feed.querySelectorAll(".choice").forEach(b=> b.addEventListener("click", ()=>{
     const card = b.closest(".card");
@@ -554,7 +574,7 @@ function wire(){
     });
     const ans = card.querySelector(".hidden-answer");
     ans.style.display = "block";
-    if (+b.dataset.i === right){ S.xp += 15; save(); xpText(); }
+    if (+b.dataset.i === right){ gainXP(15); }
   }));
   feed.querySelectorAll(".reveal-btn").forEach(b=> b.addEventListener("click", ()=>{
     b.style.display = "none";
