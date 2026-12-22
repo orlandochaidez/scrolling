@@ -187,7 +187,6 @@
   <button data-mode="words">Word cards only <span class="chk">✓</span></button>
   <div class="mdiv"></div>
   <button id="menuLiked">♥ Liked <span id="likedCount"></span></button>
-  <button id="menuSaved">★ Saved <span id="savedCount"></span></button>
   <div class="mdiv"></div>
   <button id="menuReset">↻ Fresh deck</button>
   <div class="mstats" id="menuStats"></div>
@@ -406,7 +405,7 @@ function pickSpecials(){
   newsItems.forEach(it=>{ (byCat[it.c] = byCat[it.c]||[]).push(it); });
   Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
   const quota = {hn:4, ai:2, science:2, money:2, world:1, weed:1, history:2, space:1, tech:1,
-                 food:25, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:40, art:5};
+                 food:25, car:4, rocket:4, jet:3, animal:3, earth:8, pinup:40, art:5};
 const MY_PICS = [
   {id:"mypic-baddie1", t:"photo", c:"pinup", title:"Grey bikini, concrete wall", image:"img/baddie-grey-bikini.jpg", credit:"Igor Starkov · Unsplash", url:"https://unsplash.com/photos/woman-in-black-brassiere-and-panty-set-Y9ksK2aKzkU"},
   {id:"mypic-pizza1", t:"photo", c:"food", title:"Pepperoni, homemade", image:"img/pizza-pepperoni-1.jpg", credit:"📸 Orlando"},
@@ -452,7 +451,7 @@ function makeDeck(){
   return deck;
 }
 
-function railHTML(it){ return ""; }
+function railHTML(it){ const on = S.likes.includes(it.id) ? " on" : ""; return `<div class="rail"><button class="like${on}" data-id="${it.id}" aria-label="Like">♥</button></div>`; }
 function timeAgo(iso){
   if (!iso) return "";
   const mins = Math.max(1, Math.round((Date.now()-new Date(iso).getTime())/60000));
@@ -735,7 +734,6 @@ const menuEl = document.getElementById("menu"), menuBack = document.getElementBy
 function menuRefresh(){
   menuEl.querySelectorAll("[data-mode]").forEach(b=>b.classList.toggle("sel", b.dataset.mode === MODE));
   document.getElementById("likedCount").textContent = S.likes.length ? "(" + S.likes.length + ")" : "";
-  document.getElementById("savedCount").textContent = S.saves.length ? "(" + S.saves.length + ")" : "";
   document.getElementById("menuStats").textContent =
     "LVL " + (Math.floor(S.xp/200)+1) + " · " + S.xp + " XP · " + sessionCards + " cards this session";
 }
@@ -761,11 +759,6 @@ menuEl.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click", ()
 document.getElementById("menuReset").addEventListener("click", ()=>{ menuToggle(false); freshDeck(); });
 document.getElementById("menuLiked").addEventListener("click", ()=>{
   const items = S.likes.map(id=>allItems[id] || S.likedItems[id]).filter(Boolean);
-  menuToggle(false);
-  if (items.length){ items.forEach(it=>allItems[it.id]=it); build(shuffle(items), 0, false); }
-});
-document.getElementById("menuSaved").addEventListener("click", ()=>{
-  const items = S.saves.map(id=>allItems[id] || S.savedItems[id]).filter(Boolean);
   menuToggle(false);
   if (items.length){ items.forEach(it=>allItems[it.id]=it); build(shuffle(items), 0, false); }
 });

@@ -208,7 +208,7 @@ PHOTO_QUERIES = {
 PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                "diagram", "map of", "logo", "screenshot", "line drawing",
                "portrait of", "painting", "museum", "statue", "sculpture",
-               "illustration", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari"]
+               "illustration", "ariane", "prelaunch", "rollout", "festivities", "solar array", "window frame", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari"]
 PHOTO_BLOCK_ART = ["nude", "naked", "porn", "erotic", "explicit", "diagram", "map of", "logo"]
 # ladies slot blocks drawings/paintings — real photos only
 PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
@@ -372,6 +372,9 @@ def photo_items(now):
     out += _nasa_photos("rocket", "rocket launch", 4, now, rng)
     out += _nasa_photos("rocket", "SpaceX Falcon launch", 3, now, rng)
     out += _nasa_photos("earth", "Earth from ISS", 3, now, rng)
+    out += _nasa_photos("earth", "nebula Hubble", 3, now, rng)
+    out += _nasa_photos("earth", "galaxy James Webb", 3, now, rng)
+    out += _nasa_photos("earth", "Pillars of Creation", 2, now, rng)
     babes = _unsplash_babes(rng)
     print(f"photos pinup (Unsplash pool): {len(babes)}")
     out += babes
