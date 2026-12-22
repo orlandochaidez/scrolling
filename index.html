@@ -26,7 +26,8 @@
     line-height:1.28;font-weight:600}
   .small{overflow-wrap:break-word;font-size:17px;line-height:1.55;color:#5c5546;margin-top:18px}
   .author{font-size:15px;color:#8a7f66;margin-top:20px;font-weight:700;letter-spacing:.04em}
-  .huge{font-size:clamp(56px,17vw,92px);font-weight:950;letter-spacing:-.045em;line-height:1}
+  .huge{font-size:clamp(56px,17vw,92px);overflow-wrap:break-word}
+  .huge.long{font-size:clamp(26px,8.2vw,44px);letter-spacing:-.02em}font-weight:950;letter-spacing:-.045em;line-height:1}
   .step{font-size:clamp(21px,6vw,28px);font-weight:750;color:#3d382e;margin-top:20px}
   .anim{opacity:0;transform:translateY(18px)}
   .card.live .anim{animation:up .65s cubic-bezier(.2,.9,.3,1.15) forwards}
@@ -332,6 +333,7 @@ if (!S.savedItems) S.savedItems = {};
 function save(){ try { localStorage.setItem("scrolls-v1", JSON.stringify(S)); } catch(e){} }
 
 let sessionCards = 0, activeSec = 0, nextCheck = 300, stillDue = false;
+const countedCards = new Set();
 setInterval(()=>{ if (!document.hidden){ activeSec++; if (activeSec >= nextCheck) stillDue = true; } }, 1000);
 function fmtTime(s){ const m = Math.floor(s/60); return m < 1 ? s + " seconds" : m + (m===1 ? " minute" : " minutes"); }
 function gainXP(n){
@@ -368,7 +370,7 @@ function pickSpecials(){
   newsItems.forEach(it=>{ (byCat[it.c] = byCat[it.c]||[]).push(it); });
   Object.keys(byCat).forEach(k=>byCat[k]=weightedShuffle(byCat[k]));
   const quota = {hn:4, ai:2, science:2, money:2, world:1, weed:1, history:2, space:1, tech:1,
-                 food:8, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:12, art:5};
+                 food:25, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:40, art:5};
   const picked = [];
   Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
   const workouts = shuffle(WORKOUTS).slice(0,4).map(w=>({
@@ -441,7 +443,7 @@ function cardHTML(it, pos){
   } else if (it.t === "steps"){
     inner = `<div class="big anim">${esc(it.big)}</div>` +
       it.steps.map((s,i)=>`<div class="step anim d${i+1}">${esc(s)}</div>`).join("") +
-      `<div class="huge pop d${it.steps.length+1}" style="margin-top:26px">${esc(it.answer)}</div>` +
+      `<div class="huge pop d${it.steps.length+1}${it.answer.length>12?" long":""}" style="margin-top:26px">${esc(it.answer)}</div>` +
       `<div class="small anim d4">${esc(it.small)}</div>`;
   } else if (it.t === "hearts"){
     inner = `<div class="big anim">${esc(it.big)}</div><div class="hearts"><span>♥</span><span>♥</span><span>♥</span></div>` +
@@ -562,7 +564,9 @@ function observe(){
       const idx = [...feed.children].indexOf(card);
       prog.style.width = (totalCards ? Math.min(100,(idx+1)/(totalCards+1)*100) : 0) + "%";
       if (card !== lastCardEl){
-        lastCardEl = card; sessionCards++; xpText(); saveSpot(idx);
+        lastCardEl = card;
+        if (!countedCards.has(idx)){ countedCards.add(idx); sessionCards++; }
+        xpText(); saveSpot(idx);
         if (stillDue && !card.dataset.end) setTimeout(showStill, 700);
       }
       const id = card.dataset.id;

@@ -197,14 +197,15 @@ def nasa_photo_items(now):
 
 
 PHOTO_QUERIES = {
-    "food": (["cheeseburger", "tacos al pastor", "ramen bowl", "pizza", "sushi", "grilled steak"], 12),
+    "food": (["cheeseburger", "tacos al pastor", "ramen bowl", "pizza", "sushi", "grilled steak", "burrito", "fried chicken", "pancakes", "ice cream sundae"], 25),
     "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 6),
     "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 5),
     "animal": (["lion", "tiger", "elephant", "wolf"], 5),
     # Ladies: REAL photos only (no drawings/paintings/posters), tasteful
     # beach/bikini, adult, free-licensed — nothing explicit.
     "pinup": (["bikini beach", "swimsuit model", "bikini", "woman beach",
-               "beach volleyball woman", "bikini model", "woman sunglasses beach"], 16),
+               "beach volleyball woman", "bikini model", "woman sunglasses beach",
+               "beach woman summer", "swimsuit woman", "woman pool summer"], 40),
     # Famous art, public domain, with title + credit info on the card.
     "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
              "Hokusai", "Rembrandt painting", "Gustav Klimt"], 6),
@@ -292,7 +293,7 @@ def _commons_photos(cat, queries, cap, now, rng):
     # round-robin across queries so one query can't fill the whole slot
     picked, per_q = [], {}
     for it in pool:
-        if per_q.get(it["_q"], 0) >= 2:
+        if per_q.get(it["_q"], 0) >= max(2, -(-cap // max(1, len(queries)))):
             continue
         per_q[it["_q"]] = per_q.get(it["_q"], 0) + 1
         picked.append(it)
