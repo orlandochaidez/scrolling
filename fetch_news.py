@@ -201,12 +201,6 @@ PHOTO_QUERIES = {
     "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 6),
     "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 5),
     "animal": (["lion", "tiger", "elephant", "wolf"], 5),
-    # Ladies: REAL photos only (no drawings/paintings/posters), tasteful
-    # beach/bikini, adult, free-licensed — nothing explicit.
-    "pinup": (["bikini beach", "swimsuit model", "bikini model", "plus size model",
-               "fashion model", "model woman", "woman fashion photography",
-               "beach volleyball woman", "woman sunglasses beach",
-               "swimsuit woman", "woman pool summer", "beautiful woman"], 40),
     # Famous art, public domain, with title + credit info on the card.
     "art": (["Van Gogh painting", "Claude Monet", "Johannes Vermeer",
              "Hokusai", "Rembrandt painting", "Gustav Klimt"], 6),
@@ -352,6 +346,23 @@ def _nasa_photos(cat, query, cap, now, rng):
     return out
 
 
+def _unsplash_babes(rng, cap=40):
+    """Babes come ONLY from the hand-harvested Unsplash bikini pool
+    (babes_pool.json, free license, photographer credited). No Wikimedia
+    ladies — Orlando killed that Dec 22 after fashion-model junk."""
+    import os
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "babes_pool.json")
+    try:
+        pool = json.load(open(path))
+    except Exception as e:
+        print(f"babes pool failed: {e}", file=sys.stderr)
+        return []
+    rng.shuffle(pool)
+    return [{"t": "photo", "c": "pinup", "title": p["title"], "image": p["image"],
+             "url": p["url"], "credit": p["photographer"] + " · Unsplash",
+             "source": "Unsplash"} for p in pool[:cap]]
+
+
 def photo_items(now):
     """Free photos: NASA (rockets/Earth) + Wikimedia Commons (food, cars,
     jets, animals, vintage pin-up posters). Picks rotate each run."""
@@ -361,6 +372,9 @@ def photo_items(now):
     out += _nasa_photos("rocket", "rocket launch", 4, now, rng)
     out += _nasa_photos("rocket", "SpaceX Falcon launch", 3, now, rng)
     out += _nasa_photos("earth", "Earth from ISS", 3, now, rng)
+    babes = _unsplash_babes(rng)
+    print(f"photos pinup (Unsplash pool): {len(babes)}")
+    out += babes
     for cat, (queries, cap) in PHOTO_QUERIES.items():
         try:
             got = _commons_photos(cat, queries, cap, now, rng)
