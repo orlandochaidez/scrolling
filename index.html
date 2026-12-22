@@ -373,6 +373,7 @@ function pickSpecials(){
                  food:25, car:4, rocket:3, jet:3, animal:3, earth:2, pinup:40, art:5};
   const picked = [];
   Object.keys(quota).forEach(k=>{ picked.push(...(byCat[k]||[]).slice(0, quota[k])); });
+  picked.push(...MY_PICS);
   const workouts = shuffle(WORKOUTS).slice(0,4).map(w=>({
     id:"w"+hash(w[0]), c:"workout", t:"workout", big:w[0], dose:w[1], small:w[2]}));
   workouts.forEach(w=>allItems[w.id]=w);
