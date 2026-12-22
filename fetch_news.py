@@ -208,7 +208,9 @@ PHOTO_QUERIES = {
 PHOTO_BLOCK = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
                "diagram", "map of", "logo", "screenshot", "line drawing",
                "portrait of", "painting", "museum", "statue", "sculpture",
-               "illustration", "ariane", "prelaunch", "rollout", "festivities", "solar array", "window frame", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari"]
+               "illustration", "ariane", "prelaunch", "rollout", "festivities", "solar array", "window frame", "kc-46", "tanker", "boeing", "ettore", "oven", "kitchen", "menu", "león ferrari", "leon ferrari", "musk", "elon", "conference", "keynote",
+               "briefing", "interview", "symposium", "consortium", "press event",
+               "media day", "town hall", "speech", "address at"]
 PHOTO_BLOCK_ART = ["nude", "naked", "porn", "erotic", "explicit", "diagram", "map of", "logo"]
 # ladies slot blocks drawings/paintings — real photos only
 PHOTO_BLOCK_PINUP = ["nude", "naked", "porn", "erotic", "explicit", "topless", "fetish",
