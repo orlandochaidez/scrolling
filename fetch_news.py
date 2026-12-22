@@ -197,7 +197,7 @@ def nasa_photo_items(now):
 
 
 PHOTO_QUERIES = {
-    "food": (["cheeseburger", "tacos al pastor", "ramen bowl", "pizza", "sushi", "grilled steak", "burrito", "fried chicken", "pancakes", "ice cream sundae"], 25),
+    "food": (["bacon cheeseburger", "tacos", "pizza", "grilled steak", "fried chicken", "ice cream sundae"], 25),
     "car": (["Lamborghini Huracan", "Bugatti Chiron", "Ferrari LaFerrari", "Koenigsegg", "Pagani Huayra"], 6),
     "jet": (["F-22 Raptor", "F-35 Lightning", "F/A-18 Hornet", "Eurofighter Typhoon"], 5),
     "animal": (["lion", "tiger", "elephant", "wolf"], 5),
