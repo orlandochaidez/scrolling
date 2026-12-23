@@ -123,7 +123,7 @@
     border-radius:99px;background:#191713;color:#f6f0df;text-decoration:none}
   .read-btn:active{transform:scale(.96)}
   .card.photo{padding:0;max-width:none}
-  .card.photo img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .card.photo img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:center;will-change:transform}
   .card.photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,4,.72),rgba(10,8,4,0) 45%)}
   .card.photo .cap{position:absolute;left:26px;right:96px;bottom:calc(34px + env(safe-area-inset-bottom));color:#fff;z-index:4}
   .card.photo .cap .t{font-size:22px;font-weight:850;letter-spacing:-.02em;line-height:1.2;text-shadow:0 1px 12px rgba(0,0,0,.5)}
@@ -802,6 +802,45 @@ function menuToggle(open){
   menuEl.classList.toggle("show", open);
   menuBack.classList.toggle("show", open);
 }
+/* Pinch-to-zoom on photo cards: two fingers zoom (1x-4x), drag pans while
+   zoomed, pinch back / swipe away resets. Double-tap like untouched. */
+let zoomImg=null, zScale=1, zX=0, zY=0, pinchD0=0, pinchS0=1, panLast=null;
+function applyZoom(){ if(zoomImg) zoomImg.style.transform=`translate(${zX}px,${zY}px) scale(${zScale})`; }
+function resetZoom(){ if(zoomImg){ zoomImg.style.transition="transform .25s"; zoomImg.style.transform=""; const im=zoomImg; setTimeout(()=>im.style.transition="",260);} zoomImg=null; zScale=1; zX=0; zY=0; pinchD0=0; panLast=null; }
+feed.addEventListener("touchstart", e=>{
+  const card=e.target.closest(".card.photo"); if(!card) return;
+  const img=card.querySelector("img.bg"); if(!img) return;
+  if(zoomImg && zoomImg!==img) resetZoom();
+  if(e.touches.length===2){
+    zoomImg=img; img.style.transition="";
+    pinchD0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX, e.touches[0].clientY-e.touches[1].clientY);
+    pinchS0=zScale; panLast=null;
+  } else if(e.touches.length===1 && zScale>1.02 && zoomImg===img){
+    panLast={x:e.touches[0].clientX, y:e.touches[0].clientY};
+  }
+},{passive:true});
+feed.addEventListener("touchmove", e=>{
+  if(!zoomImg) return;
+  if(e.touches.length===2 && pinchD0>0){
+    e.preventDefault();
+    const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX, e.touches[0].clientY-e.touches[1].clientY);
+    zScale=Math.min(4, Math.max(1, pinchS0*d/pinchD0));
+    if(zScale<=1.02){ zX=0; zY=0; }
+    applyZoom();
+  } else if(e.touches.length===1 && panLast && zScale>1.02){
+    e.preventDefault();
+    const maxX=(zScale-1)*innerWidth/2, maxY=(zScale-1)*innerHeight/2;
+    zX=Math.max(-maxX, Math.min(maxX, zX+e.touches[0].clientX-panLast.x));
+    zY=Math.max(-maxY, Math.min(maxY, zY+e.touches[0].clientY-panLast.y));
+    panLast={x:e.touches[0].clientX, y:e.touches[0].clientY};
+    applyZoom();
+  }
+},{passive:false});
+feed.addEventListener("touchend", e=>{
+  if(e.touches.length<2) pinchD0=0;
+  if(e.touches.length===0){ panLast=null; if(zScale<=1.05) resetZoom(); }
+},{passive:true});
+feed.addEventListener("scroll", ()=>{ if(zScale<=1.02 && zoomImg) resetZoom(); },{passive:true});
 document.getElementById("menuBtn").addEventListener("click", e=>{
   e.stopPropagation(); menuToggle(!menuEl.classList.contains("show"));
 });
