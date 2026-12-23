@@ -131,6 +131,9 @@
   .card.photo .cap a{color:#fff}
   .card.photo .rail button{background:rgba(20,16,8,.45);color:#fff;border-color:rgba(255,255,255,.35);backdrop-filter:blur(6px)}
   .card.photo .rail button.on{background:#f6f0df;color:#191713}
+  .card.photo .cap,.card.photo .shade,.card.photo .rail,#xp,#menuBtn,#progress{transition:opacity .25s}
+  body.clean .card.photo .cap,body.clean .card.photo .shade,body.clean .card.photo .rail,
+  body.clean #xp,body.clean #menuBtn,body.clean #progress{opacity:0;pointer-events:none}
   .dose{font-size:clamp(44px,14vw,72px);font-weight:950;letter-spacing:-.04em;line-height:1;margin-top:22px}
   .done-btn{margin-top:32px;align-self:flex-start;font:inherit;font-size:16px;font-weight:800;
     padding:14px 28px;border-radius:99px;border:none;background:#191713;color:#f6f0df;cursor:pointer}
@@ -756,10 +759,12 @@ function wire(){
   });
 }
 let lastTap = 0;
+let cleanTimer=null;
 feed.addEventListener("click", e=>{
   if (e.target.closest("button") || e.target.closest("a")) return;
   const now = Date.now();
   if (now - lastTap < 320){
+    clearTimeout(cleanTimer);
     const card = e.target.closest(".card");
     if (card && card.dataset.id){
       const it = allItems[card.dataset.id];
@@ -767,7 +772,13 @@ feed.addEventListener("click", e=>{
       heartPop.classList.remove("go"); void heartPop.offsetWidth; heartPop.classList.add("go");
     }
     lastTap = 0;
-  } else lastTap = now;
+  } else {
+    lastTap = now;
+    if (e.target.closest(".card.photo")){
+      clearTimeout(cleanTimer);
+      cleanTimer = setTimeout(()=>{ if(zScale<=1.02) document.body.classList.toggle("clean"); }, 340);
+    }
+  }
 });
 document.addEventListener("keydown", e=>{
   const h = feed.clientHeight;
