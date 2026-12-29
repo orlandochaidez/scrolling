@@ -8,6 +8,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Scrolling</title>
 <meta name="apple-mobile-web-app-title" content="Scrolling">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADmUlEQVR4nO3cO44USRSG0egROxgPaSwMNsAuxp9Fjs8u2AAGwkDCGwkLe4yWWiUq/6aLFHVv5j3HaKNVj1TEV5GRqsfD92+fF2z5o/oA6EscROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg+hV9QFEb96+qz6E+/n08UP1IWx46PZ1yFFNXGtVSa/TyvAyVrMR6LJytBqUDjosIS1WDmVc6zAm9XF0GIWeykem79XKWuvr1y/Vh3APr1//VX0I24r3HOnFMSSLSymRws1HZRybZQzM4tJmIlV91O85aKtXHMOXjdVsBMriKN+KH0jVWDVaOVq9aAr1GYdGcdCNOIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA6i1l+HfF7bbxFe6/OZ4ZtYOYjEQSQOInEQiYNIHEQHvpQ96PXhgVg5iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQHfiNN58h/d2sHETiIBIHkTiIxEEkDqIDX8oe9PrwQKwcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIDvzG290+Qzr2HT4rB5E4iMRBJA4icRCJg+jAl7JjrzDvxspBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxHGz9//8WX0IdzIrjv3z+vgIQ/oYFMf+eb2874Q+psSxf16v73X6PkbEsX9e0+3P3cf549g/r8/f8sR9nDyO/fP609v8/e9/tx3TcZw8jp/O3M56TlzGOn0ca0cfw8tYE+JYv9SHMtaQONaNfSjj0ZQ41ov7UMaTQXGs3fvTlzzCmcyKY+2b3VFlrIFxrF+d42llrJlxrNtnemAZa2wc65b5nlnGmhzHetmsjy1jDY9jbc395X8ml7HEsbZquPw7WaM47vZb5teuaygso3AcflAWx6ePH6qeelPndaJqrBqtHKvTi6ZKqxHoFQetPHz/9rnw6d+8fbf5/4E/QJvWjMLzb3EcK/exxiTyzKmkdmfW+uetW52AB6rfc3S7bOmjfGTq41gNRqGhDmNSv+e49Mz+Y44OWTxqsXI86TMuVVqNQK+V49KoVaRVE0/6xkG5XqcVWhEHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHET/Aygr4oGlYSBXAAAAAElFTkSuQmCC">
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;width:100%;overflow-x:hidden;background:#f6f0df;color:#191713;
@@ -878,6 +882,14 @@ loadNews().then(()=>{
   else build(makeDeck());
 });
 
+</script>
+<button id="pwa-install" style="display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:9999;background:#191713;color:#f6f0df;border:2px solid #b45309;border-radius:999px;padding:12px 22px;font:700 15px system-ui,sans-serif;box-shadow:0 10px 30px rgba(25,23,19,.35);cursor:pointer">⬇ Install Scrolling</button>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+var deferredInstall=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredInstall=e;document.getElementById('pwa-install').style.display='block';});
+document.getElementById('pwa-install').addEventListener('click',function(){if(!deferredInstall)return;deferredInstall.prompt();deferredInstall.userChoice.then(function(){deferredInstall=null;document.getElementById('pwa-install').style.display='none';});});
+window.addEventListener('appinstalled',function(){document.getElementById('pwa-install').style.display='none';});
 </script>
 </body>
 </html>
